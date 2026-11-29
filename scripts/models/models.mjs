@@ -67,13 +67,22 @@ function readJson(path) {
 
 // ---- Wix ---------------------------------------------------------------------------------------
 
+/** The Wix CLI as [file, args]. On Windows `.bin/wix` is a shell script that execFileSync can't
+ * start, so run the CLI's JS entry through Node instead (the kit's `resolveWixCli` does the same). */
+function wixCli(args) {
+  if (process.platform !== "win32") return [join(ROOT, "node_modules/.bin/wix"), args];
+  const pkgDir = join(ROOT, "node_modules/@wix/cli");
+  const { bin } = readJson(join(pkgDir, "package.json"));
+  return [process.execPath, [join(pkgDir, typeof bin === "string" ? bin : bin.wix), ...args]];
+}
+
 let session;
 function wix() {
   if (session) return session;
   const { siteId } = readJson(join(ROOT, "wix.config.json"));
   if (!siteId) fail("wix.config.json has no siteId");
   // The CLI can print update notices around the token, so take the first long token-like run.
-  const out = execFileSync(join(ROOT, "node_modules/.bin/wix"), ["token", "--site", siteId], { encoding: "utf8", cwd: ROOT });
+  const out = execFileSync(...wixCli(["token", "--site", siteId]), { encoding: "utf8", cwd: ROOT });
   const token = out.match(/[A-Za-z0-9._-]{40,}/)?.[0] ?? fail("The Wix CLI returned no token. Run `npx wix login` first.");
   return (session = { siteId, token });
 }

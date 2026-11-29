@@ -4,6 +4,9 @@ import type { ShopUrlState } from '../../wix/storefront/shop-url';
 import type { Category } from '../../wix/storefront/types';
 import type { ShopUrlView } from './ShopView';
 
+/** The parent category whose children are the store's styles (plan 15; was `sports`). */
+export const STYLE_PARENT_SLUG = 'styles';
+
 const POSSESSIVE: Record<string, string> = { men: "Men's", women: "Women's", kids: "Kids'" };
 
 /** "All", then Sports' children in the merchant's order, each with Wix's direct product count. */

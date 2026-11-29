@@ -45,17 +45,17 @@ export const navCategories: Category[] = [
 ];
 
 export const heroSlides: EditorialSlide[] = [
-  { id: "court", eyebrow: "New Release", title: "KIX COURT 1 RETRO", body: "Timeless style. Reimagined for today.", ctaLabel: "Shop Now", ...product("kix-court-1-retro") },
-  { id: "strap", eyebrow: "Just Dropped", title: "KIX STRAP HIGH LX", body: "Locked in. Lifted up.", ctaLabel: "Shop Now", ...product("kix-strap-high-lx") },
-  { id: "summit", eyebrow: "Back in Rotation", title: "KIX SUMMIT HIGH", body: "Built for the climb. Made for the street.", ctaLabel: "Shop Now", ...product("kix-summit-high") },
-  { id: "design", eyebrow: "Make It Yours", title: "DESIGN YOUR PAIR", body: "Recolor the upper, sole, laces and accent.", ctaLabel: "Customize", href: "/customize", imageUrl: `${HOME}/basketball-red.jpg`, imageAlt: "Red sneakers with white laces" },
+  { id: "court", eyebrow: "New Release", title: "RIVIERA WRAP DRESS", body: "Timeless style. Reimagined for today.", ctaLabel: "Shop Now", ...product("nastel-riviera-wrap-dress") },
+  { id: "strap", eyebrow: "Just Dropped", title: "SOIRÉE PLEATED GOWN", body: "Locked in. Lifted up.", ctaLabel: "Shop Now", ...product("nastel-soiree-pleated-gown") },
+  { id: "summit", eyebrow: "Back in Rotation", title: "OXFORD SHIRT", body: "Built for the climb. Made for the street.", ctaLabel: "Shop Now", ...product("nastel-oxford-shirt") },
+  { id: "design", eyebrow: "Make It Yours", title: "DESIGN YOUR PAIR", body: "Recolor the upper, sole, laces and accent.", ctaLabel: "Customize", href: "/shop", imageUrl: `${HOME}/basketball-red.jpg`, imageAlt: "Red sneakers with white laces" },
 ];
 
 export const collectionSlides: EditorialSlide[] = [
   { id: "next", eyebrow: "Limited Collection", title: "BUILT FOR WHAT'S NEXT", body: "Icons, reimagined.", ctaLabel: "Explore", href: "/shop", imageUrl: `${SPECIMENS}/black-training.jpg`, imageAlt: "Black sneakers with orange straps" },
-  { id: "nightshift", eyebrow: "Limited Collection", title: "NIGHTSHIFT HIGH", body: "Dark mode. Full speed.", ctaLabel: "Explore", ...product("kix-nightshift-high") },
-  { id: "meridian", eyebrow: "Limited Collection", title: "MERIDIAN PREMIUM", body: "Clean lines. Long days.", ctaLabel: "Explore", ...product("kix-meridian-premium") },
-  { id: "orbit", eyebrow: "Limited Collection", title: "ORBIT HIGH", body: "Bold color. Big moves.", ctaLabel: "Explore", ...product("kix-orbit-high") },
+  { id: "nightshift", eyebrow: "Limited Collection", title: "ATELIER SLIP DRESS", body: "Dark mode. Full speed.", ctaLabel: "Explore", ...product("nastel-atelier-slip-dress") },
+  { id: "meridian", eyebrow: "Limited Collection", title: "TAILORED SUIT JACKET", body: "Clean lines. Long days.", ctaLabel: "Explore", ...product("nastel-tailored-suit-jacket") },
+  { id: "orbit", eyebrow: "Limited Collection", title: "LITTLE BLOOM PARTY DRESS", body: "Bold color. Big moves.", ctaLabel: "Explore", ...product("nastel-little-bloom-party-dress") },
 ];
 
 export const memberPerks: MemberPerk[] = [

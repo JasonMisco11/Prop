@@ -8,7 +8,7 @@ import { seoTags } from '@wix/seo';
 import { SEO } from '@wix/seo/components';
 import { loadSEOTagsServiceConfig } from '@wix/seo/services';
 import ShopView from '../../components/storefront/ShopView';
-import { scopeLabel, sneakerNav, urlView } from '../../components/storefront/explore';
+import { STYLE_PARENT_SLUG, scopeLabel, sneakerNav, urlView } from '../../components/storefront/explore';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import { fetchCategories, fetchCategoryBySlug, fetchFacetData, searchCatalog } from '../../wix/storefront/catalog';
 import { cleanShopUrl, parseShopUrl } from '../../wix/storefront/shop-url';
@@ -67,7 +67,7 @@ if (!category) {
   console.error('[category] not found or read failed:', slug);
   Astro.response.status = 404;
 }
-const sportsId = categories.find((c) => c.slug === 'sports')?.id ?? null;
+const sportsId = categories.find((c) => c.slug === STYLE_PARENT_SLUG)?.id ?? null;
 ---
 
 {category ? (

@@ -4,7 +4,7 @@
 // Server-rendered with the URL's filters, so a shared link opens filtered; ShopView takes over in
 // the browser. Every read is guarded and logged: an unhandled throw truncates the streamed page.
 import ShopView from '../components/storefront/ShopView';
-import { scopeLabel, sneakerNav, urlView } from '../components/storefront/explore';
+import { STYLE_PARENT_SLUG, scopeLabel, sneakerNav, urlView } from '../components/storefront/explore';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { fetchCategories, fetchFacetData, searchCatalog } from '../wix/storefront/catalog';
 import { cleanShopUrl, parseShopUrl } from '../wix/storefront/shop-url';
@@ -23,8 +23,8 @@ try {
   // fetchCategories() swallows its own errors and returns [], so an empty list is the failure signal.
   categories = await fetchCategories();
   if (categories.length === 0) console.error('[shop] no categories from Wix');
-  sports = categories.find((c) => c.slug === 'sports') ?? null;
-  if (categories.length > 0 && !sports) console.error('[shop] category missing: sports');
+  sports = categories.find((c) => c.slug === STYLE_PARENT_SLUG) ?? null;
+  if (categories.length > 0 && !sports) console.error('[shop] category missing:', STYLE_PARENT_SLUG);
   const categoryId = sports?.id ?? null;
   const [page, facets] = await Promise.allSettled([searchCatalog({ limit: 24, categoryId, ...filters }), fetchFacetData({ categoryId })]);
   if (page.status === 'fulfilled') {

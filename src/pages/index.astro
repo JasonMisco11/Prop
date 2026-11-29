@@ -1,6 +1,6 @@
 ---
 // Home page (plans 03 and 07). Live from Wix Stores, fetched inside a guarded try as the kit's page skeletons do:
-//   shopCategories → fetchCategories() filtered to children of the `sports` category, by index
+//   shopCategories → fetchCategories() filtered to children of the `styles` category (STYLE_PARENT_SLUG), by index
 //   newArrivals / popularNow → fetchProductsByCategory() of the owner-curated `new-arrivals` / `popular`
 //   product slides' photos → fetchMainImagesBySlug(), in parallel with the rest
 // Still placeholder copy in src/data/mock.ts: heroSlides / collectionSlides (a Wix CMS collection later) and memberPerks.
@@ -14,6 +14,7 @@ import ProductCard from '../components/ui/ProductCard.astro';
 import SectionHeading from '../components/ui/SectionHeading.astro';
 import type { TileTone } from '../components/ui/tones';
 import SiteLayout from '../layouts/SiteLayout.astro';
+import { STYLE_PARENT_SLUG } from '../components/storefront/explore';
 import { collectionSlides, heroSlides, memberPerks } from '../data/mock';
 import { fetchCategories, fetchMainImagesBySlug, fetchProductsByCategory } from '../wix/storefront/catalog';
 import type { Category, ProductSummary } from '../wix/storefront/types';
@@ -33,9 +34,9 @@ try {
   if (categories.length === 0) console.error('[home] no categories from Wix');
   const bySlug = (slug: string) => categories.find((c) => c.slug === slug);
   if (categories.length > 0) {
-    for (const slug of ['sports', 'new-arrivals', 'popular']) if (!bySlug(slug)) console.error('[home] category missing:', slug);
+    for (const slug of [STYLE_PARENT_SLUG, 'new-arrivals', 'popular']) if (!bySlug(slug)) console.error('[home] category missing:', slug);
   }
-  const sports = bySlug('sports');
+  const sports = bySlug(STYLE_PARENT_SLUG);
   shopCategories = sports
     ? categories.filter((c) => c.parentId === sports.id).sort((a, b) => a.index - b.index || a.name.localeCompare(b.name))
     : [];

@@ -2,6 +2,7 @@
 // into the page's parts, the eyebrow, the Product Details rows, the size range and the
 // recommendation scopes. Pure: no Wix calls.
 import type { Category, ProductDetail, ProductSummary } from '../../wix/storefront/types';
+import { STYLE_PARENT_SLUG } from './explore';
 
 const EYEBROW: Record<string, string> = { men: "Men's Shoe", women: "Women's Shoe", kids: "Kids' Shoe" };
 const ENTITIES: Record<string, string> = {
@@ -56,7 +57,7 @@ export function plainText(html: string): string {
 
 export function productPage(product: ProductDetail, categories: Category[]): ProductPage {
   const byId = new Map(categories.map((c) => [c.id, c]));
-  const sportsId = categories.find((c) => c.slug === 'sports')?.id ?? null;
+  const sportsId = categories.find((c) => c.slug === STYLE_PARENT_SLUG)?.id ?? null;
   const direct = product.categoryIds.map((id) => byId.get(id)).filter((c): c is Category => !!c);
   const gender = direct.find((c) => EYEBROW[c.slug]) ?? null;
   const sport = direct.find((c) => sportsId !== null && c.parentId === sportsId) ?? null;

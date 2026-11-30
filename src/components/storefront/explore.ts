@@ -9,7 +9,7 @@ export const STYLE_PARENT_SLUG = 'styles';
 
 const POSSESSIVE: Record<string, string> = { men: "Men's", women: "Women's", kids: "Kids'" };
 
-/** "All", then Sports' children in the merchant's order, each with Wix's direct product count. */
+/** "All", then the style parent's children (Dresses, Shirts, Suits) in the merchant's order, each with Wix's direct product count. */
 export function sneakerNav(categories: Category[], sportsId: string | null, currentId: string | null) {
   const sports = categories
     .filter((c) => sportsId !== null && c.parentId === sportsId)

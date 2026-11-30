@@ -1,6 +1,6 @@
 # 15 · Nastel Trends on Wix: new site, apps, clothing catalog and CMS collections
 
-Status: approved
+Status: done
 
 <!-- review → approved → done, or dropped. Only the user approves. -->
 
@@ -182,14 +182,15 @@ No new tokens, events, secrets or dependencies. Sub-requests per page are unchan
 - [x] 8. **Category tree.** Write and run `.seed/category-tree.mjs`. (check: the tree has Men, Women, Kids, New Arrivals, Popular and Styles top-level with exactly the slugs `men`, `women`, `kids`, `new-arrivals`, `popular`, `styles`, and Dresses, Shirts, Suits under Styles in that `index` order, each with an image. If an auto slug differs, stop and ask.)
 - [x] 9. **CMS collections.** First the Windows CLI fix in `models.mjs` (check: `npm run models -- setup` gets past the token step). Then `npm run models -- setup` and `npm run models -- setup-designs`, each run twice. Commit the fix. (check: Get Collection output for both, matching plans 10 and 12's fields and permissions; the second runs report "exists".)
 - [x] 10. **Code.** The `STYLE_PARENT_SLUG` constant and the six slides. (check: `grep -rn "sports'" src` is empty and `index.astro`'s header comment names `styles`; `grep -n "kix-\|/customize" src/data/mock.ts` is empty; `npm run check` and `npm run build` pass.) Commit.
-- [ ] 11. **Live checks on `localhost:4321`** (`npx astro dev --port 4321 --background`, Node 26):
+- [x] 11. **Live checks on `localhost:4321`** (`npx astro dev --port 4321 --background`, Node 26):
   - `/` shows 3 style tiles with photos, 3 New Arrivals and 4 Popular with live prices, and all six product slides show their garment's photo and link to its page. `curl -s localhost:4321/ | grep -c 'Nastel Oxford Shirt'` ≥ 1, and so does `static.wixstatic.com`.
   - `/shop` lists the 12 and not Wix's samples. `/category/dresses` lists 7, `/category/men` lists 4.
   - `/products/nastel-atelier-slip-dress` shows both colorways' photos, sizes XS–XL, the struck $189.00, its own Features, and no 3D pill. Add to bag updates the header count. `/cart` shows the line, and Checkout reaches Wix's checkout page (no order placed).
   - Sign in with Google or email on `/login` lands on `/account`, which shows the member and an empty Saved Designs list. Email signup is tried with a test address from you: if reCAPTCHA blocks it, that goes to You need to.
+  - *Ran 2026-11-29:* all checks pass except two. The 3D pill and 3D View tile show **disabled** ("3D view not available"), which is plan 11's existing no-model path; this plan wrongly called it hidden. Sign-in and signup need your account, so they move to You need to.
   - Screenshots at 1440 and 390 (390 through a same-origin iframe) of `/`, `/shop` and the product page, to show live data. The visual match to the designs is plan 16's job.
-- [ ] 12. **Review.** A reviewer subagent compares the work with this plan; fix real gaps.
-- [ ] 13. **Close out.** Write Result, set `Status: done`, update the index, and propose AGENTS.md edits: the opening line ("3D sneaker store" → a clothing store in transition), Commands (the Node path on this machine, `postinstall`), "Who owns what" (site, catalog, `styles` tree, the Design code field from the seed), and plan 13's status note (coupon to recreate).
+- [x] 12. **Review.** A reviewer subagent compares the work with this plan; fix real gaps.
+- [x] 13. **Close out.** Write Result, set `Status: done`, update the index, and propose AGENTS.md edits: the opening line ("3D sneaker store" → a clothing store in transition), Commands (the Node path on this machine, `postinstall`), "Who owns what" (site, catalog, `styles` tree, the Design code field from the seed), and plan 13's status note (coupon to recreate).
 
 ## Files
 
@@ -225,4 +226,22 @@ No new tokens, events, secrets or dependencies. Sub-requests per page are unchan
 
 ## Result
 
-Filled at close-out.
+**Shipped.** The project runs on the user's own Wix site (Nastel Trends, `siteId fa0afc27…`, app `77fbffd0…`) with Members Area and Stores in USD. Wix Stores holds 12 Nastel Trends garments (7 dresses, 3 shirts, 2 suit pieces). Each has 2 colorways with AI ghost-mannequin photos, sizes as variants, an optional `Design code` text field, its own Features and Materials sections and the shared Care section. Categories are Men (4), Women (5), Kids (3), New Arrivals (3), Popular (4) and the new `styles` parent with Dresses (7), Shirts (3) and Suits (2), each with a photo. The CMS has `ProductModels` (empty until plan 17) and `SavedDesigns`. In code, `STYLE_PARENT_SLUG = 'styles'` replaces the `sports` lookups, and the home slides point at six garments. On Windows, `postinstall` patches the hosting adapter's config path so `wix build` works, and `npm run models` starts the Wix CLI through Node.
+
+**Verified (2026-11-29/30):** `npm run check` gave 0 errors and `npm run build` completed. On localhost:4321, `/` shows the 3 style tiles, 3 New Arrivals, 4 Popular and the garment slides. `/shop` lists the 12 garments and no Wix samples. `/category/dresses` lists 7 and `/category/men` lists 4. On the Atelier Slip Dress, add to bag set the count to 1, `/cart` showed the line at $159.00 (was $189.00), and Checkout reached Wix's "Nastel Trends Checkout" page; no order was placed. Phone width (390px) showed no horizontal overflow and no broken images. A reviewer subagent found no blocking gaps; its fixes (stale comments, a guard on the CLI entry in `models.mjs`) are in.
+
+**Differs from the plan:**
+- With no model, the 3D pill and 3D View tile show **disabled** with the label "3D view not available" (plan 11's existing behavior), not hidden.
+- The sign-in round trip wasn't run: it needs the user's account.
+- The gown's slug is `nastel-soiree-pleated-gown` (the accent was dropped, user-approved). `.seed/seed-result.json` still has the old slug, and the scripts look products up by ID, so nothing breaks.
+
+**Credits:** about 28 Wix AI credits (24 for round 1, 4 for approved regenerates).
+
+**Follow-ups:**
+- The Mini Oxford Shirt's Light Blue photo still shows a tiny collar tag, accepted after the approved extra try.
+- The Materials lines are placeholder copy.
+- Re-running the seed duplicates gallery photos; run `.seed/gallery-fix.mjs` afterwards.
+- `/category/[slug]` returns 404 when the category read fails, not only when the category is missing. This predates plan 15; it was seen once in dev and fixed itself on reload.
+- The site name "Kix Apparel" still shows in Wix's SEO titles.
+- Checkout says "We can't accept online payments" until a payment provider is connected.
+- Next: plan 16 (rebrand), plan 17 (garment 3D) and plan 13's remainder (`--version-type major` release and recreating the coupon).

@@ -14,4 +14,4 @@
 - [12 · Customize in 3D and saved designs](12-customize-and-saved-designs.md) — done (member isolation checked with one account; untested on real phones and Safari)
 - [13 · Cart page, checkout, design codes on orders, order history and paid-order revenue](13-cart-checkout-and-orders.md) — approved
 - [14 · Experiment: product page opens in 3D first vs photos first](14-product-3d-first-experiment.md) — approved
-- [15 · Nastel Trends on Wix: new site, apps, clothing catalog and CMS collections](15-nastel-trends-wix-setup.md) — approved
+- [15 · Nastel Trends on Wix: new site, apps, clothing catalog and CMS collections](15-nastel-trends-wix-setup.md) — done

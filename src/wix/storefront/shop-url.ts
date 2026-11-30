@@ -26,7 +26,7 @@ const SEARCH_MAX = 100; // the kit's search limit (catalog-core searchQuery)
  * The URL without keys the explore page can't honour, or null when it is already clean. Bad price
  * bounds and over-long searches would make the catalog query throw (an error that no retry fixes);
  * `sort` and `category` have no control on the page, and the store's live `category` switch would
- * widen /shop past its Sports scope. Redirecting to the cleaned URL fixes server and client alike.
+ * widen /shop past its Styles scope. Redirecting to the cleaned URL fixes server and client alike.
  */
 export function cleanShopUrl(url: URL): URL | null {
   const next = new URL(url);

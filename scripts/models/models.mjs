@@ -73,7 +73,9 @@ function wixCli(args) {
   if (process.platform !== "win32") return [join(ROOT, "node_modules/.bin/wix"), args];
   const pkgDir = join(ROOT, "node_modules/@wix/cli");
   const { bin } = readJson(join(pkgDir, "package.json"));
-  return [process.execPath, [join(pkgDir, typeof bin === "string" ? bin : bin.wix), ...args]];
+  const entry = typeof bin === "string" ? bin : bin?.wix;
+  if (!entry) fail("Wix CLI entry not found in node_modules/@wix/cli/package.json");
+  return [process.execPath, [join(pkgDir, entry), ...args]];
 }
 
 let session;

@@ -31,7 +31,7 @@ export interface ProductPage {
   details: DetailRow[];
   /** First and last Size choice ("7", "12"); null when the product has no Size option. */
   sizeRange: { first: string; last: string } | null;
-  /** The sport (child of Sports) and gender categories, for You Might Also Like. */
+  /** The style (child of Styles) and gender categories, for You Might Also Like. */
   sportId: string | null;
   genderId: string | null;
   viewAllHref: string | null;

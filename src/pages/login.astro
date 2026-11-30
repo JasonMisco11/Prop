@@ -19,8 +19,8 @@ Astro.response.headers.set('Cache-Control', 'private, no-store');
 if (await fetchCurrentMember()) return Astro.redirect(returnTo ?? DEFAULT_RETURN_TO);
 ---
 
-<SiteLayout title="Sign in · Kix" description="Sign in to your Kix account.">
-  <AuthSplit headline={['Sneakers', 'Move culture', 'Forward']} subhead={['Same passion.', 'A more personal experience.']} photo="/images/auth/sign-in-stool.jpg">
+<SiteLayout title="Sign in · Nastel Trends" description="Sign in to your Nastel Trends account.">
+  <AuthSplit headline={['Style', 'Moves culture', 'Forward']} subhead={['Same passion.', 'A more personal experience.']} photo="/images/auth/sign-in-stool.jpg">
     <FormCard title="Sign in" className="auth-split__card">
       <form class="auth-form" method="post" data-auth-form="login">
         <TextField id="login-email" label="Email" labelVisible type="email" autocomplete="email" required placeholder="Enter your email" size="lg" errors />
@@ -30,7 +30,7 @@ if (await fetchCurrentMember()) return Astro.redirect(returnTo ?? DEFAULT_RETURN
         <Button type="submit" size="form" label="Sign in" busyLabel="Signing in…" disabled className="auth-form__submit" />
         <Divider label="or" className="auth-form__divider" />
         <Button variant="secondary" size="form" label="Continue with Google" disabled attrs={{ 'data-google': '' }}><GoogleMark slot="leading" /></Button>
-        <p class="auth-form__switch">New to Kix? <a href={withReturnTo('/create-account', returnTo)}>Create account</a></p>
+        <p class="auth-form__switch">New to Nastel Trends? <a href={withReturnTo('/create-account', returnTo)}>Create account</a></p>
         <p class="sr-only" aria-live="polite" data-form-status></p>
       </form>
       <VerifyEmailForm />

@@ -27,8 +27,6 @@ interface Props {
 const { title, description, posthogBootstrap } = Astro.props;
 const navItems = [
   ...navCategories.map((category) => ({ label: category.name, href: `/category/${category.slug}` })),
-  { label: 'Customize', href: '/customize' },
-  { label: 'Membership', href: '/membership' },
 ];
 ---
 

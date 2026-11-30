@@ -34,6 +34,6 @@ export function initForgotPassword(form: HTMLFormElement) {
     logPasswordResetRequested('forgot_password');
     track('password_reset_requested', { source: 'forgot_password', outcome });
     form.querySelectorAll<HTMLElement>('[data-reset-hide]').forEach((element) => { element.hidden = true; });
-    controls.showAlert({ tone: 'info', text: `If there's a Kix account for ${email}, a reset link is on its way. It works for 3 hours.` }, true);
+    controls.showAlert({ tone: 'info', text: `If there's a Nastel Trends account for ${email}, a reset link is on its way. It works for 3 hours.` }, true);
   });
 }

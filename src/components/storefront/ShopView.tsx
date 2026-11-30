@@ -124,14 +124,14 @@ export default function ShopView({ initialProducts, initialCategories, initialCa
     <div className="explore">
       <div className="explore__head">
         <h1 className="ui-page-title">{total !== null ? `${total} ${label}` : label}</h1>
-        <SearchField id="explore-search" label="Search sneakers" placeholder="Search" value={search} onSubmit={submitSearch} className="explore__search" />
+        <SearchField id="explore-search" label="Search styles" placeholder="Search" value={search} onSubmit={submitSearch} className="explore__search" />
         <p className="sr-only" aria-live="polite">{ready && userChanged.current && shop.total !== null ? `${shop.total} ${label}` : ''}</p>
       </div>
 
       <aside className="explore__sidebar" aria-label="Categories and filters">
-        <h2 className="ui-filter-heading explore__sidebar-heading">Sneakers</h2>
+        <h2 className="ui-filter-heading explore__sidebar-heading">Styles</h2>
         <CategoryNav
-          label="Sneaker categories"
+          label="Style categories"
           items={categoryNav}
           className="explore__categories"
           onNavigate={() => track('catalog_filtered', { filter: 'category', category: scope.slug }, { beacon: true })}
@@ -187,7 +187,7 @@ export default function ShopView({ initialProducts, initialCategories, initialCa
         <h2 id="explore-results" className="sr-only">Results</h2>
         {shop.error ? (
           <div className="ui-empty" role="alert">
-            <p className="ui-empty__title">We couldn't load sneakers.</p>
+            <p className="ui-empty__title">We couldn't load styles.</p>
             <p className="ui-empty__text">Check your connection and try again.</p>
             <div className="ui-empty__actions">
               <button type="button" className="ui-button ui-button--primary" onClick={retry}>Try again</button>
@@ -201,7 +201,7 @@ export default function ShopView({ initialProducts, initialCategories, initialCa
         ) : products.length === 0 ? (
           hasFilters ? (
             <div className="ui-empty">
-              <p className="ui-empty__title">No sneakers match these filters.</p>
+              <p className="ui-empty__title">No styles match these filters.</p>
               <p className="ui-empty__text">Try another search, a wider price range or fewer colors.</p>
               <div className="ui-empty__actions">
                 <button type="button" className="ui-button ui-button--primary" onClick={clear}>Clear filters</button>
@@ -209,10 +209,10 @@ export default function ShopView({ initialProducts, initialCategories, initialCa
             </div>
           ) : (
             <div className="ui-empty">
-              <p className="ui-empty__title">No sneakers here yet.</p>
+              <p className="ui-empty__title">No styles here yet.</p>
               {scope.slug !== 'all' && (
                 <div className="ui-empty__actions">
-                  <a className="ui-button ui-button--secondary" href="/shop">See all sneakers</a>
+                  <a className="ui-button ui-button--secondary" href="/shop">See all styles</a>
                 </div>
               )}
             </div>

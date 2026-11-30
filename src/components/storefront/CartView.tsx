@@ -216,8 +216,8 @@ export default function CartView() {
         {continueLink}
         <div className="cart__lines ui-empty">
           <p className="ui-empty__title">Your bag is empty.</p>
-          <p className="ui-empty__text">Find a pair, spin it in 3D and make it yours.</p>
-          <div className="ui-empty__actions"><a className="ui-button ui-button--primary ui-button--lg" href="/shop">Find Your Pair</a></div>
+          <p className="ui-empty__text">Find a look you love and make it yours.</p>
+          <div className="ui-empty__actions"><a className="ui-button ui-button--primary ui-button--lg" href="/shop">Find Your Look</a></div>
         </div>
         {live}
       </div>

@@ -13,7 +13,7 @@ interface Props {
 }
 
 export default function ColorDot({ name, hex, count, pressed, pending = false, onToggle }: Props) {
-  const label = `${name}, ${count} ${count === 1 ? 'sneaker' : 'sneakers'}`;
+  const label = `${name}, ${count} ${count === 1 ? 'style' : 'styles'}`;
   return (
     <button
       type="button"

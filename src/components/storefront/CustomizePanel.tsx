@@ -57,7 +57,7 @@ export type CartNote = { kind: 'stock' } | { kind: 'code'; code: string } | { ki
 /** The buy column's status text when a customized add is blocked. */
 export const CART_NOTE_BLOCKED = {
   unencodable: "This design has colors we can't order. Reset a part or pick from the palette.",
-  no_field: "Custom pairs can't be ordered for this sneaker yet.",
+  no_field: "Custom designs can't be ordered for this piece yet.",
 } as const;
 
 function cartNoteText(note: CartNote): string {

@@ -25,7 +25,7 @@ try {
 }
 ---
 
-<SiteLayout title="Your Cart · Kix" description="Your Kix bag.">
+<SiteLayout title="Your Cart · Nastel Trends" description="Your Nastel Trends bag.">
   <CartView client:only="react">
     <CartSkeleton slot="fallback" />
   </CartView>
@@ -34,7 +34,7 @@ try {
     <section class="cart-related" aria-labelledby="cart-related">
       <div class="ui-section-heading ui-section-heading--caps">
         <h2 id="cart-related">You Might Also Like</h2>
-        <a class="ui-arrow-link" href="/category/popular">View All<span class="sr-only"> popular sneakers</span><ArrowRight aria-hidden="true" /></a>
+        <a class="ui-arrow-link" href="/category/popular">View All<span class="sr-only"> popular styles</span><ArrowRight aria-hidden="true" /></a>
       </div>
       <div class="pdp__related-grid">
         {related.map((item, index) => <ProductCard product={item} tone={relatedTones[index % relatedTones.length]} size="wide" />)}

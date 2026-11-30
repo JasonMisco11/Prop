@@ -23,7 +23,7 @@ export const emailRule: Rule = (input) => {
 export const firstNameRule: Rule = (input) => (input.value.trim() ? '' : 'Enter your first name.');
 export const lastNameRule: Rule = (input) => (input.value.trim() ? '' : 'Enter your last name.');
 
-export const NETWORK_ERROR: Message = { tone: 'error', text: "We couldn't reach Kix. Check your connection and try again." };
+export const NETWORK_ERROR: Message = { tone: 'error', text: "We couldn't reach Nastel Trends. Check your connection and try again." };
 
 function fillMessage(target: HTMLElement, message: Pick<Message, 'text' | 'link' | 'action'>) {
   target.replaceChildren(document.createTextNode(message.text));

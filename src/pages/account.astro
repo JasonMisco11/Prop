@@ -56,7 +56,7 @@ const memberSince = member.memberSince
   : '';
 ---
 
-<SiteLayout title="Account · Kix" description="Your Kix account.">
+<SiteLayout title="Account · Nastel Trends" description="Your Nastel Trends account.">
   <div class="account" data-account data-member-id={member.id} data-login-email={member.loginEmail}>
     <div class="account__head">
       <Avatar name={member.displayName} photoUrl={member.photoUrl} size="lg" className="account__avatar" />
@@ -102,7 +102,7 @@ const memberSince = member.memberSince
           {ordersFailed ? (
             <p class="ui-design-list__empty">We couldn't load your orders. Refresh to try again.</p>
           ) : orders.length === 0 ? (
-            <p class="ui-design-list__empty">No orders yet. <a href="/shop">Find your pair</a></p>
+            <p class="ui-design-list__empty">No orders yet. <a href="/shop">Find your look</a></p>
           ) : (
             <ul class="ui-order-list">
               {orders.map((order) => {
@@ -157,7 +157,7 @@ const memberSince = member.memberSince
           {designsFailed ? (
             <p class="ui-design-list__empty">We couldn't load your saved designs. Refresh to try again.</p>
           ) : designs.length === 0 ? (
-            <p class="ui-design-list__empty" data-designs-empty>No saved designs yet. <a href="/shop">Find a pair to customize</a></p>
+            <p class="ui-design-list__empty" data-designs-empty>No saved designs yet. <a href="/shop">Find a style to customize</a></p>
           ) : (
             <>
               <ul class="ui-design-list">
@@ -171,7 +171,7 @@ const memberSince = member.memberSince
                         {colorsOf(design).map(({ hex }) => <span style={`--swatch-color: ${hex}`} />)}
                       </span>
                       <div class="ui-design-row__text">
-                        <a class="ui-design-row__name" href={href}>{design.title || 'Kix sneaker'}</a>
+                        <a class="ui-design-row__name" href={href}>{design.title || 'Saved design'}</a>
                         <p class="ui-design-row__meta">
                           {design.baseColor && <>{design.baseColor} · </>}Saved <time datetime={design.savedAt} data-saved-at>{savedDate.format(new Date(design.savedAt))}</time>
                           <span class="sr-only">. Colors: {describe(design)}</span>
@@ -193,7 +193,7 @@ const memberSince = member.memberSince
                   );
                 })}
               </ul>
-              <p class="ui-design-list__empty" data-designs-empty hidden>No saved designs yet. <a href="/shop">Find a pair to customize</a></p>
+              <p class="ui-design-list__empty" data-designs-empty hidden>No saved designs yet. <a href="/shop">Find a style to customize</a></p>
             </>
           )}
           <p class="sr-only" aria-live="polite" data-designs-status></p>

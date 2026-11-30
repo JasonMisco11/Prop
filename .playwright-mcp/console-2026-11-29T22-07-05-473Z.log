@@ -1,0 +1,1109 @@
+[    1000ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://frog.wix.com/?_brandId=wix&_siteBranchId=undefined&_ms=2635&_isHeadless=undefined&_hostingPlatform=undefined&_lv=2.0.985%7CC&src=72&evid=181&msid=fa0afc27-0219-4b1e-8d25-15bc6bc168c4&vsi=ed0da8a5-89b8-4285-8f34-a120c91c14ac&platform=headless&_isca=1&_iscf=1&_ispd=0&_ise=1&_=17959900174260:1
+[    1718ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://frog.wix.com/headless?_brandId=wix&_siteBranchId=undefined&_ms=3208&_isHeadless=undefined&_hostingPlatform=undefined&_lv=2.0.985%7CC&_authToken=OauthNG.JWS.eyJraWQiOiJZSEJzdUpwSCIsImFsZyI6IkhTMjU2In0.eyJkYXRhIjoie1wiaW5zdGFuY2VcIjp7XCJpbnN0YW5jZUlkXCI6XCI1YWYxNzYxYS04MGY3LTRhZDUtYjE5Yy1mNWFkZmE4MGExNTFcIixcImFwcERlZklkXCI6XCI3N2ZiZmZkMC1hNTI2LTQyMDItOTdkZS0yOThlMjBmNjMwODlcIixcInNpZ25EYXRlXCI6XCIyMDI2LTExLTI5VDIxOjU5OjQ2LjA4MFpcIixcInBlcm1pc3Npb25zXCI6XCJcIixcImRlbW9Nb2RlXCI6ZmFsc2UsXCJzaXRlT3duZXJJZFwiOlwiNzA0NGZhMzktMDU0Ny00YjlmLTgwZjAtMzdmZjQ1ODUzMmZhXCIsXCJhaWRcIjpcImI0YTUxMjAxLTVhZmEtNGRkNC1iZGRmLTJhMjE1MmI3MWY0Y1wiLFwibWV0YVNpdGVJZFwiOlwiZmEwYWZjMjctMDIxOS00YjFlLThkMjUtMTViYzZiYzE2OGM0XCIsXCJleHBpcmF0aW9uRGF0ZVwiOlwiMjAyNi0xMS0zMFQwMTo1OTo0Ni4wODBaXCIsXCJzY2RcIjpcIjIwMjYtMTEtMjlUMjA6MTQ6NDEuODg0WlwiLFwiYWNkXCI6XCIyMDI2LTExLTI5VDE5OjU5OjQzWlwifX0iLCJpYXQiOjE3OTU5ODk1ODYsImV4cCI6MTc5NjAwMzk4Nn0.OF7eHc8wYaO6bjk-x6M1tQK3Vw5_bhS4xi76AHatnUY&bsi=626d6082-0259-4e8d-9f18-ef5e8d386e55%7C1&vsi=ed0da8a5-89b8-4285-8f34-a120c91c14ac&src=76&evid=1109&pid=&pn=1&viewer=unknown&pt=&pa=&pti=&url=http%3A%2F%2Flocalhost%3A4321%2Fshop&ref=&bl=en-US&pl=en-US%2Cen&_isca=1&_iscf=1&_ispd=0&_ise=0&_=17959900179970:1
+[    2013ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[    2628ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[    3131ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[    3644ms] [ERROR] AppId 196175ca-0c1e-41ec-9f9a-ceafda45b2bd does not expose function correctly, error code: Client 404 @ http://localhost:4321/@vite/client:368
+[   11509ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://frog.wix.com/?_brandId=wix&_siteBranchId=undefined&_ms=2904&_isHeadless=undefined&_hostingPlatform=undefined&_lv=2.0.985%7CC&src=72&evid=181&msid=fa0afc27-0219-4b1e-8d25-15bc6bc168c4&vsi=ed0da8a5-89b8-4285-8f34-a120c91c14ac&platform=headless&_isca=1&_iscf=1&_ispd=0&_ise=1&_=17959900283950:1
+[   12694ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://frog.wix.com/headless?_brandId=wix&_siteBranchId=undefined&_ms=3484&_isHeadless=undefined&_hostingPlatform=undefined&_lv=2.0.985%7CC&_authToken=OauthNG.JWS.eyJraWQiOiJZSEJzdUpwSCIsImFsZyI6IkhTMjU2In0.eyJkYXRhIjoie1wiaW5zdGFuY2VcIjp7XCJpbnN0YW5jZUlkXCI6XCI1YWYxNzYxYS04MGY3LTRhZDUtYjE5Yy1mNWFkZmE4MGExNTFcIixcImFwcERlZklkXCI6XCI3N2ZiZmZkMC1hNTI2LTQyMDItOTdkZS0yOThlMjBmNjMwODlcIixcInNpZ25EYXRlXCI6XCIyMDI2LTExLTI5VDIxOjU5OjQ2LjA4MFpcIixcInBlcm1pc3Npb25zXCI6XCJcIixcImRlbW9Nb2RlXCI6ZmFsc2UsXCJzaXRlT3duZXJJZFwiOlwiNzA0NGZhMzktMDU0Ny00YjlmLTgwZjAtMzdmZjQ1ODUzMmZhXCIsXCJhaWRcIjpcImI0YTUxMjAxLTVhZmEtNGRkNC1iZGRmLTJhMjE1MmI3MWY0Y1wiLFwibWV0YVNpdGVJZFwiOlwiZmEwYWZjMjctMDIxOS00YjFlLThkMjUtMTViYzZiYzE2OGM0XCIsXCJleHBpcmF0aW9uRGF0ZVwiOlwiMjAyNi0xMS0zMFQwMTo1OTo0Ni4wODBaXCIsXCJzY2RcIjpcIjIwMjYtMTEtMjlUMjA6MTQ6NDEuODg0WlwiLFwiYWNkXCI6XCIyMDI2LTExLTI5VDE5OjU5OjQzWlwifX0iLCJpYXQiOjE3OTU5ODk1ODYsImV4cCI6MTc5NjAwMzk4Nn0.OF7eHc8wYaO6bjk-x6M1tQK3Vw5_bhS4xi76AHatnUY&bsi=1abebea9-e122-4809-949a-0cf83f01e5dd%7C1&vsi=ed0da8a5-89b8-4285-8f34-a120c91c14ac&src=76&evid=1109&pid=&pn=1&viewer=unknown&pt=&pa=&pti=&url=http%3A%2F%2Flocalhost%3A4321%2Fproducts%2Fnastel-soiree-pleated-gown&ref=&bl=en-US&pl=en-US%2Cen&_isca=1&_iscf=1&_ispd=0&_ise=0&_=17959900289750:1
+[  106477ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[  114236ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4321/favicon.ico:1
+[  115072ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  116315ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  117234ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  118260ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  119507ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  121056ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  121903ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  122700ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  123746ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  124699ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  125047ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  125931ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  127238ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  127746ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  128667ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  129411ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  130213ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  131329ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  131999ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  132396ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  133222ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  134252ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  134900ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  135925ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  136637ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  137664ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  140483ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  143399ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  144012ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  144731ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  145290ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  146130ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  147025ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  147851ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  148880ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  150865ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  152008ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  152769ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  154191ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  154582ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  155135ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  156423ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  157059ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  157450ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  158212ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  159397ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  160312ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  161589ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  164152ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  165217ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  166805ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  168259ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  168998ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  170325ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  171300ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  172389ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  173139ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  175708ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  176907ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  178328ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  179454ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  180774ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[  184413ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[  186499ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[  188053ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[30803599ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[30809014ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[30810979ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[30900401ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[30937366ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[30941793ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31237341ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31239404ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31243918ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31275440ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31277031ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31277770ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31466515ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31466635ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31484526ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31496332ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://frog.wix.com/?_brandId=wix&_siteBranchId=undefined&_ms=199635&_isHeadless=undefined&_hostingPlatform=undefined&_lv=2.0.985%7CC&src=72&evid=181&msid=fa0afc27-0219-4b1e-8d25-15bc6bc168c4&vsi=ed0da8a5-89b8-4285-8f34-a120c91c14ac&platform=headless&_isca=1&_iscf=1&_ispd=0&_ise=1&_=17960215032010:1
+[31510279ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://frog.wix.com/headless?_brandId=wix&_siteBranchId=undefined&_ms=217251&_isHeadless=undefined&_hostingPlatform=undefined&_lv=2.0.985%7CC&_authToken=OauthNG.JWS.eyJraWQiOiJZSEJzdUpwSCIsImFsZyI6IkhTMjU2In0.eyJkYXRhIjoie1wiaW5zdGFuY2VcIjp7XCJpbnN0YW5jZUlkXCI6XCI1YWYxNzYxYS04MGY3LTRhZDUtYjE5Yy1mNWFkZmE4MGExNTFcIixcImFwcERlZklkXCI6XCI3N2ZiZmZkMC1hNTI2LTQyMDItOTdkZS0yOThlMjBmNjMwODlcIixcInNpZ25EYXRlXCI6XCIyMDI2LTExLTMwVDA2OjQwOjI0Ljg1M1pcIixcInBlcm1pc3Npb25zXCI6XCJcIixcImRlbW9Nb2RlXCI6ZmFsc2UsXCJzaXRlT3duZXJJZFwiOlwiNzA0NGZhMzktMDU0Ny00YjlmLTgwZjAtMzdmZjQ1ODUzMmZhXCIsXCJhaWRcIjpcIjE5N2NmMjMzLTIxYzctNGFiMC1iZDBmLTBiYjBmNzc1MjE4ZlwiLFwibWV0YVNpdGVJZFwiOlwiZmEwYWZjMjctMDIxOS00YjFlLThkMjUtMTViYzZiYzE2OGM0XCIsXCJleHBpcmF0aW9uRGF0ZVwiOlwiMjAyNi0xMS0zMFQxMDo0MDoyNC44NTNaXCIsXCJzY2RcIjpcIjIwMjYtMTEtMjlUMjA6MTQ6NDEuODg0WlwiLFwiYWNkXCI6XCIyMDI2LTExLTI5VDE5OjU5OjQzWlwifX0iLCJpYXQiOjE3OTYwMjA4MjQsImV4cCI6MTc5NjAzNTIyNH0.IdaVFJveuO95WPN4MrTGr0wzzPefqc8QlX-VPTMtjSA&bsi=a81404b0-2ff9-4583-9906-d4e75aed28de%7C1&vsi=ed0da8a5-89b8-4285-8f34-a120c91c14ac&src=76&evid=1109&pid=&pn=1&viewer=unknown&pt=&pa=&pti=&url=http%3A%2F%2Flocalhost%3A4321%2Fproducts%2Fnastel-soiree-pleated-gown&ref=http%3A%2F%2Flocalhost%3A4321%2Fproducts%2Fnastel-soiree-pleated-gown&bl=en-US&pl=en-US%2Cen&_isca=1&_iscf=1&_ispd=0&_ise=0&_=17960215198230:1
+[31546026ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31546771ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31548284ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31549476ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31549797ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31551256ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31553088ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31554376ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31556700ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31559826ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31560295ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31560979ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31562346ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31562598ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31563520ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31565381ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31565526ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31566014ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31566349ms] [ERROR] AppId 196175ca-0c1e-41ec-9f9a-ceafda45b2bd does not expose function correctly, error code: Client 404 @ http://localhost:4321/@vite/client:368
+[31567476ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31568741ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31569359ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31570928ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31571325ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31572301ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31573707ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31573793ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31574893ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31575514ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31576070ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31577081ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31578607ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31579160ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31580226ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31581546ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31581972ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31582584ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31585134ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31585901ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31586695ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31588399ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31588924ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31589694ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31592015ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31592231ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31592807ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31594025ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31594362ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31594989ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31596436ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31596826ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31597360ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31598238ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31598453ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31598958ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31599804ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31599990ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31600326ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31602416ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31602659ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31603119ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31603984ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31604195ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31604860ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31606246ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31606508ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31607117ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31608268ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31608732ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31609292ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31611107ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31612695ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31615928ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31635797ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31636564ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31638820ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31639934ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31640340ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31641151ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31647494ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31648347ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31648896ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31649315ms] [ERROR] AppId 196175ca-0c1e-41ec-9f9a-ceafda45b2bd does not expose function correctly, error code: Client 404 @ http://localhost:4321/@vite/client:368
+[31653304ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31653414ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31654416ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31655472ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31655817ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31656510ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31657700ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31658099ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31658831ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31681765ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31685896ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31686551ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31687358ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31688528ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31688901ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31689471ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31691786ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31692127ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31692802ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31694022ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31694432ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31695057ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31696040ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31696333ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31696840ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31697756ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31698251ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31698703ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31699589ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31700047ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31700518ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31701832ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31702066ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31702487ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31703375ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31703810ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31704266ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31705249ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31705681ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31706243ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31707434ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31707901ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31708431ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31709475ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31709803ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31710380ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31711522ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31711878ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31712276ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31713244ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31713697ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31714369ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31715502ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31716021ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31716594ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31717657ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31718063ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31718755ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31720120ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31720446ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31720927ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31721791ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31721984ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31722510ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31723360ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31723611ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31724135ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31725091ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31725437ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31725947ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31727458ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31728049ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31729033ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31730322ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31730887ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31731580ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31732887ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31733249ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31733704ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31734620ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31734936ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31735369ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31736227ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31736472ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31736966ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31737961ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31738240ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31738714ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31739705ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31740049ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31740546ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31741634ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31742094ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31742688ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31744229ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31744498ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31744874ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31745936ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31746161ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31746538ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31753618ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31754037ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31754604ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31756191ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31756433ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31756881ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31757959ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31758342ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31758835ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31759981ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31760307ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31760826ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31762846ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31763255ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31763950ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31765061ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31765662ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31766239ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31767963ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31768320ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31768928ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31769994ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31770243ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31770703ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31771824ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31772069ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31772490ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31773673ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31774240ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31774720ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31776021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31777298ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31778457ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31806131ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31807180ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31809071ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31810499ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31811952ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31814880ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31816222ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31817294ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31821477ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[31823789ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31824135ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31824755ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31826064ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31826350ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31826819ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31828029ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31828627ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31829692ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31830754ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31831299ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31831922ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31833341ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31833640ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31834094ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31835355ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31835602ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31836302ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31837508ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31837892ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31838424ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31840066ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31840381ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31840884ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31841840ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31842470ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31843210ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31844221ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31844587ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31845390ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31846342ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31846770ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31847682ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31851395ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31851760ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31852336ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31859888ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31860178ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31860719ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31861927ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31862167ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31862714ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31863658ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31863982ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31864456ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31865798ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31866015ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31866435ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31867333ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31867814ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31868309ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31870606ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31870920ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31871354ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31872301ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31872553ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31873178ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31874740ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31875128ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31875720ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31876832ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31877618ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31878331ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31881765ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31882174ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31882843ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31883853ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31884155ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31884747ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31886952ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31887357ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31887836ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31888865ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31889172ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31889609ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31890765ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31891027ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31891417ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31892281ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31892498ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31893275ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31894581ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31894816ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31895201ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31897162ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31897451ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31897942ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31898843ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31899037ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31899570ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31900449ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[31900804ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[31901274ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[31902178ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[32927457ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32927860ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32928981ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[32930024ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32930491ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32931793ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[32937430ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32939469ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32942230ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[32944611ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32945397ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32946037ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[32947102ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32947695ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32948793ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[32951932ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32952855ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32953731ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[32955781ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32956377ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32957284ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[32959646ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32960826ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32962160ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[32963956ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32965163ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32967015ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[32969708ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[32971256ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[32974195ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[37824398ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37826850ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37828706ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37832339ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37835344ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37837297ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37838731ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37840328ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37841368ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37842311ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37843267ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37844317ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37846487ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37851909ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37854052ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37868959ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37872321ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37874559ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37876283ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37879052ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37882387ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37884879ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37887231ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37889188ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37891519ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37904925ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37907840ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37910361ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37912869ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37916718ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37919071ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37921559ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37924029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37925991ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37928057ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37930566ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37932427ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37935512ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37937622ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37940130ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37942511ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37944778ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37948173ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37953915ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37956066ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37958087ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37960122ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37961974ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37964276ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37966451ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37968237ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37970735ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37972964ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37974393ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37976149ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37978105ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37980148ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37982134ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37983705ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37986029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37987992ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37990018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37991856ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37993985ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37996033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[37998267ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38000562ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38002637ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38004601ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38007014ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38009228ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38011270ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38012862ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38015013ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38016921ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38018851ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38020655ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38022660ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38024385ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38026391ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38028428ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38030514ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38032506ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38034315ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38036081ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38038108ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38040245ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38041849ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38043420ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38044939ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38046465ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38047877ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38049965ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38051809ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38053520ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38055613ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38057146ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38058791ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38060838ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38062767ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38064296ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38066068ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38067711ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38070038ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38071815ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38073418ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38075463ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38077507ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38079511ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38081391ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38083202ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38085107ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38086730ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38088623ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38090833ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38093079ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38095124ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38097006ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38099111ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38101032ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38102705ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38104686ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38106537ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38108047ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38109826ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38111438ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38113049ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38115491ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38117686ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38119117ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38120648ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38121952ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38123734ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38125935ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38127818ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38129695ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38131495ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38132797ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38134972ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38137174ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38138704ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38140280ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38141947ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38143541ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38145899ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38148693ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38150791ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38152488ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38154394ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38156326ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38158167ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38159755ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38161246ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38162780ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38164676ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38166729ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38168356ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38169909ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38171718ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38174019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38177450ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38178840ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38180660ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38182786ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38184702ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38186367ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38188286ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38189934ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38191562ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38193993ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38195896ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38198116ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38199672ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38201257ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38202835ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38204793ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38206543ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38208297ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38209968ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38211537ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38213215ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38215060ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38217071ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38218689ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38220446ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38222297ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38223831ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38225689ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38227922ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38230064ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38232375ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38234491ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38236785ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38239882ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38242099ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38243997ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38246119ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38247786ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38249686ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38251604ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38253946ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38255854ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38257428ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38258780ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38260645ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38262487ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38264522ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38266260ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38267938ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38269536ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38271666ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38273121ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38275392ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38277219ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38278630ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38280453ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38282203ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38283843ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38286116ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38287642ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38289076ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38290800ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38292169ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38293760ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38295709ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38298095ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38299794ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38301816ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38303596ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38304921ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38306606ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38308363ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38310397ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38312174ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38313765ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38315104ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38316775ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38318668ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38320708ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38322172ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38323820ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38325471ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38326827ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38328626ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38330609ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38332151ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38333954ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38335674ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38336915ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38338722ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38340819ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38342388ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38343862ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38345534ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38347237ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38349192ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38351268ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38353140ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38356592ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38358740ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38361148ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38363730ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[38363940ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ http://localhost:4321/@vite/client:1
+[49172581ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49176066ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49181398ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49183645ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49184172ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49185052ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49191019ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49191391ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49192014ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49199806ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49200305ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49200880ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49203207ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49203637ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49204326ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49206331ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49206869ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49207455ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49213787ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49214917ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49216623ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49225228ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49225952ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49226856ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49249447ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49253038ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49261257ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49265656ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49271561ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49298298ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49299522ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49300926ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49321820ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:240:20
+    at http://localhost:4321/products/nastel-soiree-pleated-gown:291:3
+[49325423ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
+[49327587ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
+[49338080ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49346018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49350121ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49355099ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49359797ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49364021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49368196ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49371470ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49375840ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49379908ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49386197ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49393985ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49398880ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49404081ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49410406ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49415250ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49427527ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49515589ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49522738ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49529185ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49538036ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49542420ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49547177ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49553451ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49557302ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49560897ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49566358ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49570667ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49575012ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49579767ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49584334ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49588551ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49594294ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49597876ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49603947ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49608549ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49615272ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49619714ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49625493ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49630292ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49634753ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49640112ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49644473ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49649037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49653032ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49659711ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49664313ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49669385ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49675271ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49681166ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49685667ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49690365ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49694784ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49699618ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49705296ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49709934ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49714201ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49719282ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49727679ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49736249ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49742912ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49748639ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49754429ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49767569ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49779728ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49787424ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49795403ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49805643ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49814817ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49823687ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49831776ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1
+[49845907ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4321/products/nastel-soiree-pleated-gown:1

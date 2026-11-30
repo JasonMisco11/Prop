@@ -110,7 +110,7 @@ const posthogBootstrap: PostHogBootstrap | undefined = variant
       <ProductView client:load initial={product} eyebrow={page.eyebrow} summaryHtml={page.summaryHtml} model={model} experiment={variant} />
 
       <section class="pdp__perks" aria-labelledby="pdp-perks">
-        <h2 id="pdp-perks" class="sr-only">Shopping with Kix</h2>
+        <h2 id="pdp-perks" class="sr-only">Shopping with Nastel Trends</h2>
         <PerkCard title="Shipping" text="Calculated at checkout"><Truck /></PerkCard>
         <PerkCard title="Returns" text="Per our store policy"><RotateCcw /></PerkCard>
         <PerkCard title="Secure Checkout" text="Hosted by Wix"><Lock /></PerkCard>
@@ -153,12 +153,12 @@ const posthogBootstrap: PostHogBootstrap | undefined = variant
     </div>
   </SiteLayout>
 ) : (
-  <SiteLayout title="Sneaker not found · Kix">
+  <SiteLayout title="Product not found · Nastel Trends">
     <div class="explore-missing ui-empty">
-      <h1 class="ui-page-title">This sneaker doesn't exist.</h1>
+      <h1 class="ui-page-title">This product doesn't exist.</h1>
       <p class="ui-empty__text">It may have sold out or moved.</p>
       <div class="ui-empty__actions">
-        <a class="ui-button ui-button--primary" href="/shop">See all sneakers</a>
+        <a class="ui-button ui-button--primary" href="/shop">See all styles</a>
       </div>
     </div>
   </SiteLayout>

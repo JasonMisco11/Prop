@@ -72,8 +72,8 @@ const tone = (tones: TileTone[], index: number) => tones[index % tones.length];
 const perkIcons = { truck: Truck, returns: RefreshCcw, lock: LockKeyhole };
 ---
 
-<SiteLayout title="Kix · Sneakers" description="New releases, limited collections and every Kix category in one place.">
-  <h1 class="sr-only">Kix sneakers</h1>
+<SiteLayout title="Nastel Trends · Clothing for Men, Women and Kids" description="New releases, limited collections and every Nastel Trends category in one place.">
+  <h1 class="sr-only">Nastel Trends: clothing for men, women and kids</h1>
 
   {heroes.length > 0 && (
     <Carousel label="Featured releases" count={heroes.length} arrows className="home-hero">
@@ -100,7 +100,7 @@ const perkIcons = { truck: Truck, returns: RefreshCcw, lock: LockKeyhole };
   )}
 
   {collections.length > 0 && (
-    <Carousel label="Limited collection" count={collections.length} dots="end" className="home-banner">
+    <Carousel label="Limited collection" count={collections.length} dots="end" autoplay={5000} className="home-banner">
       {collections.map((slide, index) => <FeatureSlide slide={slide} index={index} total={collections.length} tone="taupe" variant="banner" />)}
     </Carousel>
   )}

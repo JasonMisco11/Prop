@@ -25,7 +25,7 @@ import ProductGallery, { type Mode, type ProductGalleryHandle } from '../ui/Prod
 
 interface Props {
   initial: ProductDetail;
-  /** "Men's Shoe"; null hides it. */
+  /** "Men's Clothing"; null hides it. */
   eyebrow: string | null;
   /** The description's first paragraph (merchant HTML). */
   summaryHtml: string | null;
@@ -189,7 +189,7 @@ export default function ProductView({ initial, eyebrow, summaryHtml, model, expe
     if (code) {
       if (!gallery) return;
       if (!model) {
-        gallery.showNote("3D isn't available for this sneaker, so the design can't open.");
+        gallery.showNote("3D isn't available for this piece, so the design can't open.");
         return;
       }
       // "S" reads the named Color's preset, in stock or not; without a Color, the colors on show.
@@ -198,7 +198,7 @@ export default function ProductView({ initial, eyebrow, summaryHtml, model, expe
       const base = choice && choicePreset ? { choiceId: choice.choiceId, colorName: choice.name, zones: choicePreset.zones } : codeColor ? null : preset;
       const zones = decodeDesignCode(code, base?.zones ?? null, zonesOnModel);
       if (!zones) {
-        gallery.showNote("This design code doesn't fit this sneaker.");
+        gallery.showNote("This design code doesn't fit this piece.");
         return;
       }
       if (!gallery.open3d()) return;
@@ -222,7 +222,7 @@ export default function ProductView({ initial, eyebrow, summaryHtml, model, expe
       return;
     }
     if (!model) {
-      gallery.showNote("3D isn't available for this sneaker, so the design can't open.");
+      gallery.showNote("3D isn't available for this piece, so the design can't open.");
       return;
     }
     const before = latest.current;

@@ -25,8 +25,6 @@ export interface MemberPerk {
   icon: "truck" | "returns" | "lock";
 }
 
-const HOME = "/images/home";
-const SPECIMENS = "/images/design-system";
 
 /** The photo and its alt text come from the product in Wix Stores. */
 function product(slug: string) {
@@ -48,11 +46,11 @@ export const heroSlides: EditorialSlide[] = [
   { id: "court", eyebrow: "New Release", title: "RIVIERA WRAP DRESS", body: "Timeless style. Reimagined for today.", ctaLabel: "Shop Now", ...product("nastel-riviera-wrap-dress") },
   { id: "strap", eyebrow: "Just Dropped", title: "SOIRÉE PLEATED GOWN", body: "Locked in. Lifted up.", ctaLabel: "Shop Now", ...product("nastel-soiree-pleated-gown") },
   { id: "summit", eyebrow: "Back in Rotation", title: "OXFORD SHIRT", body: "Built for the climb. Made for the street.", ctaLabel: "Shop Now", ...product("nastel-oxford-shirt") },
-  { id: "design", eyebrow: "Make It Yours", title: "DESIGN YOUR PAIR", body: "Recolor the upper, sole, laces and accent.", ctaLabel: "Customize", href: "/shop", imageUrl: `${HOME}/basketball-red.jpg`, imageAlt: "Red sneakers with white laces" },
+  { id: "meadow", eyebrow: "Fresh Cut", title: "MEADOW SHIRT DRESS", body: "Easy shape. All-day ease.", ctaLabel: "Shop Now", ...product("nastel-meadow-shirt-dress") },
 ];
 
 export const collectionSlides: EditorialSlide[] = [
-  { id: "next", eyebrow: "Limited Collection", title: "BUILT FOR WHAT'S NEXT", body: "Icons, reimagined.", ctaLabel: "Explore", href: "/shop", imageUrl: `${SPECIMENS}/black-training.jpg`, imageAlt: "Black sneakers with orange straps" },
+  { id: "next", eyebrow: "Limited Collection", title: "BUILT FOR WHAT'S NEXT", body: "Icons, reimagined.", ctaLabel: "Explore", ...product("nastel-solstice-midi-dress") },
   { id: "nightshift", eyebrow: "Limited Collection", title: "ATELIER SLIP DRESS", body: "Dark mode. Full speed.", ctaLabel: "Explore", ...product("nastel-atelier-slip-dress") },
   { id: "meridian", eyebrow: "Limited Collection", title: "TAILORED SUIT JACKET", body: "Clean lines. Long days.", ctaLabel: "Explore", ...product("nastel-tailored-suit-jacket") },
   { id: "orbit", eyebrow: "Limited Collection", title: "LITTLE BLOOM PARTY DRESS", body: "Bold color. Big moves.", ctaLabel: "Explore", ...product("nastel-little-bloom-party-dress") },

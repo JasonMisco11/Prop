@@ -20,14 +20,17 @@ export function sneakerNav(categories: Category[], sportsId: string | null, curr
   ];
 }
 
-/** The headline's words after the count: "Lifestyle Sneakers", "Men's Sneakers", "New Arrivals". */
+/** A style's name for a count of one: "1 Dress". Unlisted names stay as the merchant wrote them. */
+const SINGULAR: Record<string, string> = { dresses: 'Dress', shirts: 'Shirt', suits: 'Suit' };
+
+/** The headline's words after the count: "Styles", "Dresses", "Men's Styles", "New Arrivals". */
 export function scopeLabel(category: Category | null, sportsId: string | null): { one: string; many: string } {
-  const sneakers = (prefix = '') => ({ one: `${prefix}Sneaker`, many: `${prefix}Sneakers` });
-  if (!category || category.id === sportsId) return sneakers();
-  if (sportsId !== null && category.parentId === sportsId) return sneakers(`${category.name} `);
-  if (POSSESSIVE[category.slug]) return sneakers(`${POSSESSIVE[category.slug]} `);
+  const styles = (prefix = '') => ({ one: `${prefix}Style`, many: `${prefix}Styles` });
+  if (!category || category.id === sportsId) return styles();
+  if (sportsId !== null && category.parentId === sportsId) return { one: SINGULAR[category.slug] ?? category.name, many: category.name };
+  if (POSSESSIVE[category.slug]) return styles(`${POSSESSIVE[category.slug]} `);
   if (category.slug === 'new-arrivals') return { one: 'New Arrival', many: 'New Arrivals' };
-  if (category.slug === 'popular') return sneakers('Popular ');
+  if (category.slug === 'popular') return styles('Popular ');
   return { one: category.name, many: category.name };
 }
 

@@ -86,6 +86,7 @@
   --ds-motion-fast: 150ms;
   --ds-motion-base: 200ms;
   --ds-motion-spin: 800ms;
+  --ds-motion-slide: 450ms;
   --ds-panel-shadow: 0 8px 30px rgb(93 70 50 / 3%);
 }
 
@@ -350,7 +351,7 @@ a.ui-button { text-decoration: none; }
 .ui-icon-button--plain svg { width: clamp(24px, 2.2vw, 32px); height: clamp(24px, 2.2vw, 32px); stroke-width: 1.6; }
 .ui-icon-button--plain:hover:not(:disabled) { background: transparent; opacity: .7; }
 
-.ui-wordmark { display: inline-block; font-size: clamp(32px, 3.5vw, 50px); line-height: 1; text-decoration: none; color: var(--color-black); }
+.ui-wordmark { display: inline-block; font-size: clamp(22px, 2.3vw, 34px); line-height: 1; letter-spacing: .01em; white-space: nowrap; text-decoration: none; color: var(--color-black); }
 
 .ui-site-nav ul { display: flex; align-items: center; gap: clamp(24px, 4.1vw, 60px); margin: 0; padding: 0; list-style: none; }
 .ui-site-nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-text-secondary); font-family: var(--font-display); font-size: clamp(15px, 1.6vw, 23px); font-weight: 600; letter-spacing: .02em; text-decoration: none; text-transform: uppercase; white-space: nowrap; transition: color var(--ds-motion-fast); }
@@ -479,6 +480,15 @@ a.ui-button { text-decoration: none; }
 .ui-carousel--dots-end .ui-carousel__dot::before { width: clamp(10px, .9vw, 13px); height: clamp(10px, .9vw, 13px); background: var(--color-white); }
 .ui-carousel--dots-end .ui-carousel__dot[aria-current="true"]::before { background: var(--color-black); }
 .ui-carousel__arrows { display: flex; gap: clamp(12px, 1.4vw, 20px); }
+/* Swipe and drag: vertical moves still scroll; a slide that comes in eases from the side it came from. */
+.ui-carousel__slides { touch-action: pan-y; -webkit-user-select: none; user-select: none; }
+.ui-carousel [data-enter="next"] { animation: ui-carousel-in-next var(--ds-motion-slide) ease-out; }
+.ui-carousel [data-enter="prev"] { animation: ui-carousel-in-prev var(--ds-motion-slide) ease-out; }
+@keyframes ui-carousel-in-next { from { opacity: 0; transform: translateX(4%); } }
+@keyframes ui-carousel-in-prev { from { opacity: 0; transform: translateX(-4%); } }
+.ui-carousel__dots .ui-carousel__play { width: clamp(32px, 2.6vw, 38px); height: clamp(32px, 2.6vw, 38px); margin-right: var(--ds-space-2); }
+.ui-carousel__play svg { width: 16px; height: 16px; }
+.ui-carousel__play[aria-pressed="true"] .ui-carousel__play-pause, .ui-carousel__play[aria-pressed="false"] .ui-carousel__play-play { display: none; }
 
 .ui-feature-slide { position: relative; display: grid; grid-template-columns: 45fr 55fr; align-items: center; overflow: hidden; }
 .ui-feature-slide[hidden] { display: none; }
@@ -826,7 +836,7 @@ html:has(.ui-lightbox[open]) { overflow: hidden; }
   .ui-feature-slide__image { height: 240px; }
   .ui-feature-slide--banner .ui-feature-slide__image { height: 200px; }
   .ui-carousel__controls, .ui-carousel--dots-end .ui-carousel__controls { position: static; justify-content: flex-start; padding: var(--ds-space-2) 6px; }
-  .ui-carousel__dot { width: 44px; height: 44px; }
+  .ui-carousel__dot, .ui-carousel__dots .ui-carousel__play { width: 44px; height: 44px; }
   .ui-carousel--dots-end .ui-carousel__dot::before { width: 12px; height: 12px; background: var(--color-state-disabled); }
   .ui-carousel__arrows { display: none; }
   .auth-split__headline { font-size: 40px; line-height: .92; }

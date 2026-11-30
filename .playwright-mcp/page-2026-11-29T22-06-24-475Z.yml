@@ -1,0 +1,288 @@
+- generic [active] [ref=f6e1]:
+  - link "Skip to content" [ref=f6e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f6e3]:
+    - generic [ref=f6e4]:
+      - link "Kix home" [ref=f6e5] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f6e6]: KIX
+      - navigation "Main" [ref=f6e7]:
+        - list [ref=f6e8]:
+          - listitem [ref=f6e9]:
+            - link "Men" [ref=f6e10] [cursor=pointer]:
+              - /url: /category/men
+          - listitem [ref=f6e11]:
+            - link "Women" [ref=f6e12] [cursor=pointer]:
+              - /url: /category/women
+          - listitem [ref=f6e13]:
+            - link "Kids" [ref=f6e14] [cursor=pointer]:
+              - /url: /category/kids
+          - listitem [ref=f6e15]:
+            - link "Customize" [ref=f6e16] [cursor=pointer]:
+              - /url: /customize
+          - listitem [ref=f6e17]:
+            - link "Membership" [ref=f6e18] [cursor=pointer]:
+              - /url: /membership
+      - generic [ref=f6e19]:
+        - link "Bag" [ref=f6e21] [cursor=pointer]:
+          - /url: /cart
+        - link "Sign in" [ref=f6e26] [cursor=pointer]:
+          - /url: /login?returnTo=%2Fshop
+  - main [ref=f6e30]:
+    - generic [ref=f6e32]:
+      - generic [ref=f6e33]:
+        - heading "12 Sneakers" [level=1] [ref=f6e34]
+        - search [ref=f6e35]:
+          - generic [ref=f6e36]: Search sneakers
+          - searchbox "Search sneakers" [ref=f6e38]
+          - button "Search" [ref=f6e39] [cursor=pointer]
+        - paragraph [ref=f6e43]
+      - complementary "Categories and filters" [ref=f6e44]:
+        - heading "Sneakers" [level=2] [ref=f6e45]
+        - navigation "Sneaker categories" [ref=f6e46]:
+          - list [ref=f6e47]:
+            - listitem [ref=f6e48]:
+              - link "All" [ref=f6e49] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f6e50]:
+              - link "Dresses (7)" [ref=f6e51] [cursor=pointer]:
+                - /url: /category/dresses
+                - text: Dresses
+                - generic [ref=f6e52]: (7)
+            - listitem [ref=f6e53]:
+              - link "Shirts (3)" [ref=f6e54] [cursor=pointer]:
+                - /url: /category/shirts
+                - text: Shirts
+                - generic [ref=f6e55]: (3)
+            - listitem [ref=f6e56]:
+              - link "Suits (2)" [ref=f6e57] [cursor=pointer]:
+                - /url: /category/suits
+                - text: Suits
+                - generic [ref=f6e58]: (2)
+        - button "Filters" [ref=f6e59] [cursor=pointer]
+      - region "Results" [ref=f6e61]:
+        - heading "Results" [level=2] [ref=f6e62]
+        - generic [ref=f6e63]:
+          - article [ref=f6e64]:
+            - generic [ref=f6e65]:
+              - link [aria-hidden] [ref=f6e66] [cursor=pointer]:
+                - /url: /products/nastel-tailored-suit-trousers
+              - link "Choose options for Nastel Tailored Suit Trousers" [ref=f6e68] [cursor=pointer]:
+                - /url: /products/nastel-tailored-suit-trousers
+            - generic [ref=f6e72]:
+              - heading [level=3] [ref=f6e73]:
+                - link "Nastel Tailored Suit Trousers" [ref=f6e74] [cursor=pointer]:
+                  - /url: /products/nastel-tailored-suit-trousers
+              - paragraph [ref=f6e75]:
+                - generic [ref=f6e76]: $119.00
+          - article [ref=f6e77]:
+            - generic [ref=f6e78]:
+              - link [aria-hidden] [ref=f6e79] [cursor=pointer]:
+                - /url: /products/nastel-tailored-suit-jacket
+              - link "Choose options for Nastel Tailored Suit Jacket" [ref=f6e81] [cursor=pointer]:
+                - /url: /products/nastel-tailored-suit-jacket
+            - generic [ref=f6e85]:
+              - heading [level=3] [ref=f6e86]:
+                - link "Nastel Tailored Suit Jacket" [ref=f6e87] [cursor=pointer]:
+                  - /url: /products/nastel-tailored-suit-jacket
+              - paragraph [ref=f6e88]:
+                - generic [ref=f6e89]: $249.00
+          - article [ref=f6e90]:
+            - generic [ref=f6e91]:
+              - link [aria-hidden] [ref=f6e92] [cursor=pointer]:
+                - /url: /products/nastel-linen-camp-shirt
+              - generic [ref=f6e94]: Sale
+              - link "Choose options for Nastel Linen Camp Shirt" [ref=f6e96] [cursor=pointer]:
+                - /url: /products/nastel-linen-camp-shirt
+            - generic [ref=f6e100]:
+              - heading [level=3] [ref=f6e101]:
+                - link "Nastel Linen Camp Shirt" [ref=f6e102] [cursor=pointer]:
+                  - /url: /products/nastel-linen-camp-shirt
+              - paragraph [ref=f6e103]:
+                - generic [ref=f6e104]: $69.00
+                - generic [ref=f6e105]:
+                  - generic [ref=f6e106]: Was
+                  - text: $85.00
+          - article [ref=f6e107]:
+            - generic [ref=f6e108]:
+              - link [aria-hidden] [ref=f6e109] [cursor=pointer]:
+                - /url: /products/nastel-oxford-shirt
+              - link "Choose options for Nastel Oxford Shirt" [ref=f6e111] [cursor=pointer]:
+                - /url: /products/nastel-oxford-shirt
+            - generic [ref=f6e115]:
+              - heading [level=3] [ref=f6e116]:
+                - link "Nastel Oxford Shirt" [ref=f6e117] [cursor=pointer]:
+                  - /url: /products/nastel-oxford-shirt
+              - paragraph [ref=f6e118]:
+                - generic [ref=f6e119]: $79.00
+          - article [ref=f6e120]:
+            - generic [ref=f6e121]:
+              - link [aria-hidden] [ref=f6e122] [cursor=pointer]:
+                - /url: /products/nastel-mini-oxford-shirt
+              - link "Choose options for Nastel Mini Oxford Shirt" [ref=f6e124] [cursor=pointer]:
+                - /url: /products/nastel-mini-oxford-shirt
+            - generic [ref=f6e128]:
+              - heading [level=3] [ref=f6e129]:
+                - link "Nastel Mini Oxford Shirt" [ref=f6e130] [cursor=pointer]:
+                  - /url: /products/nastel-mini-oxford-shirt
+              - paragraph [ref=f6e131]:
+                - generic [ref=f6e132]: $39.00
+          - article [ref=f6e133]:
+            - generic [ref=f6e134]:
+              - link [aria-hidden] [ref=f6e135] [cursor=pointer]:
+                - /url: /products/nastel-twirl-tiered-dress
+              - generic [ref=f6e137]: Sale
+              - link "Choose options for Nastel Twirl Tiered Dress" [ref=f6e139] [cursor=pointer]:
+                - /url: /products/nastel-twirl-tiered-dress
+            - generic [ref=f6e143]:
+              - heading [level=3] [ref=f6e144]:
+                - link "Nastel Twirl Tiered Dress" [ref=f6e145] [cursor=pointer]:
+                  - /url: /products/nastel-twirl-tiered-dress
+              - paragraph [ref=f6e146]:
+                - generic [ref=f6e147]: $54.00
+                - generic [ref=f6e148]:
+                  - generic [ref=f6e149]: Was
+                  - text: $64.00
+          - article [ref=f6e150]:
+            - generic [ref=f6e151]:
+              - link [aria-hidden] [ref=f6e152] [cursor=pointer]:
+                - /url: /products/nastel-little-bloom-party-dress
+              - generic [ref=f6e154]: New
+              - link "Choose options for Nastel Little Bloom Party Dress" [ref=f6e156] [cursor=pointer]:
+                - /url: /products/nastel-little-bloom-party-dress
+            - generic [ref=f6e160]:
+              - heading [level=3] [ref=f6e161]:
+                - link "Nastel Little Bloom Party Dress" [ref=f6e162] [cursor=pointer]:
+                  - /url: /products/nastel-little-bloom-party-dress
+              - paragraph [ref=f6e163]:
+                - generic [ref=f6e164]: $64.00
+          - article [ref=f6e165]:
+            - generic [ref=f6e166]:
+              - link [aria-hidden] [ref=f6e167] [cursor=pointer]:
+                - /url: /products/nastel-soiree-pleated-gown
+              - generic [ref=f6e169]: New
+              - link "Choose options for Nastel Soirée Pleated Gown" [ref=f6e171] [cursor=pointer]:
+                - /url: /products/nastel-soiree-pleated-gown
+            - generic [ref=f6e175]:
+              - heading [level=3] [ref=f6e176]:
+                - link "Nastel Soirée Pleated Gown" [ref=f6e177] [cursor=pointer]:
+                  - /url: /products/nastel-soiree-pleated-gown
+              - paragraph [ref=f6e178]:
+                - generic [ref=f6e179]: $210.00
+          - article [ref=f6e180]:
+            - generic [ref=f6e181]:
+              - link [aria-hidden] [ref=f6e182] [cursor=pointer]:
+                - /url: /products/nastel-meadow-shirt-dress
+              - link "Choose options for Nastel Meadow Shirt Dress" [ref=f6e184] [cursor=pointer]:
+                - /url: /products/nastel-meadow-shirt-dress
+            - generic [ref=f6e188]:
+              - heading [level=3] [ref=f6e189]:
+                - link "Nastel Meadow Shirt Dress" [ref=f6e190] [cursor=pointer]:
+                  - /url: /products/nastel-meadow-shirt-dress
+              - paragraph [ref=f6e191]:
+                - generic [ref=f6e192]: $98.00
+          - article [ref=f6e193]:
+            - generic [ref=f6e194]:
+              - link [aria-hidden] [ref=f6e195] [cursor=pointer]:
+                - /url: /products/nastel-atelier-slip-dress
+              - generic [ref=f6e197]: Sale
+              - link "Choose options for Nastel Atelier Slip Dress" [ref=f6e199] [cursor=pointer]:
+                - /url: /products/nastel-atelier-slip-dress
+            - generic [ref=f6e203]:
+              - heading [level=3] [ref=f6e204]:
+                - link "Nastel Atelier Slip Dress" [ref=f6e205] [cursor=pointer]:
+                  - /url: /products/nastel-atelier-slip-dress
+              - paragraph [ref=f6e206]:
+                - generic [ref=f6e207]: $159.00
+                - generic [ref=f6e208]:
+                  - generic [ref=f6e209]: Was
+                  - text: $189.00
+          - article [ref=f6e210]:
+            - generic [ref=f6e211]:
+              - link [aria-hidden] [ref=f6e212] [cursor=pointer]:
+                - /url: /products/nastel-solstice-midi-dress
+              - link "Choose options for Nastel Solstice Midi Dress" [ref=f6e214] [cursor=pointer]:
+                - /url: /products/nastel-solstice-midi-dress
+            - generic [ref=f6e218]:
+              - heading [level=3] [ref=f6e219]:
+                - link "Nastel Solstice Midi Dress" [ref=f6e220] [cursor=pointer]:
+                  - /url: /products/nastel-solstice-midi-dress
+              - paragraph [ref=f6e221]:
+                - generic [ref=f6e222]: $145.00
+          - article [ref=f6e223]:
+            - generic [ref=f6e224]:
+              - link [aria-hidden] [ref=f6e225] [cursor=pointer]:
+                - /url: /products/nastel-riviera-wrap-dress
+              - generic [ref=f6e227]: New
+              - link "Choose options for Nastel Riviera Wrap Dress" [ref=f6e229] [cursor=pointer]:
+                - /url: /products/nastel-riviera-wrap-dress
+            - generic [ref=f6e233]:
+              - heading [level=3] [ref=f6e234]:
+                - link "Nastel Riviera Wrap Dress" [ref=f6e235] [cursor=pointer]:
+                  - /url: /products/nastel-riviera-wrap-dress
+              - paragraph [ref=f6e236]:
+                - generic [ref=f6e237]: $128.00
+  - contentinfo [ref=f6e238]:
+    - generic [ref=f6e239]:
+      - generic [ref=f6e240]:
+        - link "Kix home" [ref=f6e241] [cursor=pointer]:
+          - /url: /
+          - generic [aria-hidden] [ref=f6e242]: KIX
+        - paragraph [ref=f6e243]: © 2026 Kix. All rights reserved.
+      - navigation "Shop" [ref=f6e244]:
+        - paragraph [ref=f6e245]: Shop
+        - list [ref=f6e246]:
+          - listitem [ref=f6e247]:
+            - link "Men" [ref=f6e248] [cursor=pointer]:
+              - /url: /category/men
+          - listitem [ref=f6e249]:
+            - link "Women" [ref=f6e250] [cursor=pointer]:
+              - /url: /category/women
+          - listitem [ref=f6e251]:
+            - link "Kids" [ref=f6e252] [cursor=pointer]:
+              - /url: /category/kids
+          - listitem [ref=f6e253]:
+            - link "Customize" [ref=f6e254] [cursor=pointer]:
+              - /url: /customize
+      - navigation "Support" [ref=f6e255]:
+        - paragraph [ref=f6e256]: Support
+        - list [ref=f6e257]:
+          - listitem [ref=f6e258]:
+            - link "Help Center" [ref=f6e259] [cursor=pointer]:
+              - /url: /help
+          - listitem [ref=f6e260]:
+            - link "Shipping" [ref=f6e261] [cursor=pointer]:
+              - /url: /help/shipping
+          - listitem [ref=f6e262]:
+            - link "Returns" [ref=f6e263] [cursor=pointer]:
+              - /url: /help/returns
+          - listitem [ref=f6e264]:
+            - link "Order Status" [ref=f6e265] [cursor=pointer]:
+              - /url: /account/orders
+          - listitem [ref=f6e266]:
+            - link "Size Guide" [ref=f6e267] [cursor=pointer]:
+              - /url: /help/size-guide
+      - navigation "Company" [ref=f6e268]:
+        - paragraph [ref=f6e269]: Company
+        - list [ref=f6e270]:
+          - listitem [ref=f6e271]:
+            - link "About Kix" [ref=f6e272] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f6e273]:
+            - link "Sustainability" [ref=f6e274] [cursor=pointer]:
+              - /url: /about/sustainability
+          - listitem [ref=f6e275]:
+            - link "Careers" [ref=f6e276] [cursor=pointer]:
+              - /url: /careers
+          - listitem [ref=f6e277]:
+            - link "News" [ref=f6e278] [cursor=pointer]:
+              - /url: /news
+      - form "Join Our Newsletter" [ref=f6e279]:
+        - paragraph [ref=f6e280]: Join Our Newsletter
+        - paragraph [ref=f6e281]: Be the first to know about new releases.
+        - generic [ref=f6e282]:
+          - generic [ref=f6e283]:
+            - generic [ref=f6e284]: Email address
+            - textbox "Email address" [ref=f6e286]
+          - button "Sign up" [ref=f6e287] [cursor=pointer]
+        - paragraph [ref=f6e290]

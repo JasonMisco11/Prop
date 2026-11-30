@@ -4,7 +4,7 @@
 import type { Category, ProductDetail, ProductSummary } from '../../wix/storefront/types';
 import { STYLE_PARENT_SLUG } from './explore';
 
-const EYEBROW: Record<string, string> = { men: "Men's Shoe", women: "Women's Shoe", kids: "Kids' Shoe" };
+const EYEBROW: Record<string, string> = { men: "Men's Clothing", women: "Women's Clothing", kids: "Kids' Clothing" };
 const ENTITIES: Record<string, string> = {
   amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
   lsquo: '\u2018', rsquo: '\u2019', ldquo: '\u201C', rdquo: '\u201D', ndash: '\u2013', mdash: '\u2014', hellip: '\u2026',
@@ -20,7 +20,7 @@ export interface DetailRow {
 }
 
 export interface ProductPage {
-  /** "Men's Shoe" from the product's gender category; null when it has none or categories failed. */
+  /** "Men's Clothing" from the product's gender category; null when it has none or categories failed. */
   eyebrow: string | null;
   /** The description's first paragraph (merchant HTML), shown under the price. */
   summaryHtml: string | null;

@@ -14,7 +14,7 @@
     "env": "wix env",
     "skills": "wix skills",
     "models": "node scripts/models/models.mjs",
-    "postinstall": "node scripts/patch-wix-adapter.mjs"
+    "postinstall": "node scripts/patch-wix-adapter.mjs && node scripts/patch-vite-rename.mjs"
   },
   "dependencies": {
     "@lucide/astro": "^1.61.0",

@@ -44,3 +44,6 @@ models/web/
 
 # Catalog asset export for reuse on another site (not committed)
 exports/
+
+# Playwright MCP screenshots, snapshots and console logs from browser checks
+.playwright-mcp/

@@ -1,6 +1,0 @@
-[    1982ms] Error: PUBLIC_POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once PUBLIC_POSTHOG_PROJECT_TOKEN is configured
-    at http://localhost:4321/shop:240:20
-    at http://localhost:4321/shop:291:3
-[    2416ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/react-dom-BCNX9mNN.js?v=fa1ce0d4:17220
-[    2871ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://edge.wixapis.com/members/v1/members/my?fieldsets=FULL:1
-[    3435ms] [ERROR] AppId 196175ca-0c1e-41ec-9f9a-ceafda45b2bd does not expose function correctly, error code: Client 404 @ http://localhost:4321/@vite/client:368

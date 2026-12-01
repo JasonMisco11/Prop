@@ -40,7 +40,8 @@ const TONES: TileTone[] = ['beige', 'aqua', 'rose', 'mint', 'peach', 'periwinkle
 const SKELETONS = 6;
 /** How long the color dots wait for the store's own facets before they're hidden (its facet read failed). */
 const FACET_WAIT_MS = 8000;
-const dollars = (n: number) => `$${n}`;
+/** The site currency's symbol as Wix writes it before an amount ("$", "GH₵"); "" when it trails or no price is known. */
+const currencyPrefix = (price: string | undefined) => price?.match(/^[^\d\s.,-]+/)?.[0] ?? '';
 const toNumber = (value: number | string | undefined | null): number | null => {
   if (value == null || value === '') return null;
   const n = Number(value);
@@ -117,6 +118,8 @@ export default function ShopView({ initialProducts, initialCategories, initialCa
   };
 
   const products = shop.products;
+  const prefix = currencyPrefix(products?.[0]?.price ?? initialProducts?.[0]?.price);
+  const money = (n: number) => `${prefix}${n.toLocaleString('en-US')}`;
   const showSkeletons = products === null || (products.length === 0 && busy);
   const label = total === 1 ? scope.label.one : scope.label.many;
 
@@ -154,7 +157,7 @@ export default function ShopView({ initialProducts, initialCategories, initialCa
               <RangeSlider
                 className="explore__range"
                 min={bounds.min} max={bounds.max} value={priceValue}
-                onCommit={commitPrice} format={dollars}
+                onCommit={commitPrice} format={money}
                 minLabel="Minimum price" maxLabel="Maximum price"
               />
             </section>

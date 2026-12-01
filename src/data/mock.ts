@@ -57,7 +57,7 @@ export const collectionSlides: EditorialSlide[] = [
 ];
 
 export const memberPerks: MemberPerk[] = [
-  { id: "shipping", title: "Free Shipping", text: "On orders over $100", icon: "truck" },
+  { id: "shipping", title: "Free Shipping", text: "On orders over GH₵1,200", icon: "truck" },
   { id: "returns", title: "Easy Returns", text: "30-day return policy", icon: "returns" },
   { id: "access", title: "Exclusive Access", text: "Early drops & member-only releases", icon: "lock" },
 ];

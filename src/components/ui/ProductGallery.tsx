@@ -176,7 +176,7 @@ export default forwardRef<ProductGalleryHandle, Props>(function ProductGallery(
   useEffect(() => on3dChange(mode), [mode, on3dChange]);
   const colorLabel = customZones ? 'custom colors' : preset?.colorName;
   const viewerLabel = `${name} in 3D${colorLabel ? `, ${colorLabel}` : ''}. Drag or use arrow keys to spin.`;
-  const offLabel = model ? "3D view isn't available right now" : '3D view not available';
+  const offLabel = "3D view isn't available right now";
 
   const alt = unmatched ? `${name}, selected color` : `${name}, photo ${active + 1} of ${total}`;
   const photo = imgAttrs(src, '(min-width: 1024px) 46vw, (min-width: 768px) 48vw, 100vw');
@@ -197,7 +197,8 @@ export default forwardRef<ProductGalleryHandle, Props>(function ProductGallery(
             </button>
           </li>
         ))}
-        <li>
+        {/* No model yet (plan 17 adds garment models): photos only, no 3D controls. */}
+        {model && <li>
           {available ? (
             <button type="button" className="ui-thumbnail ui-thumbnail--3d" aria-pressed={viewing3d} aria-label="Show 3D view" onClick={() => open3d('thumbnail')}>
               <span className="ui-thumbnail__image">
@@ -213,7 +214,7 @@ export default forwardRef<ProductGalleryHandle, Props>(function ProductGallery(
               </span>
             </button>
           )}
-        </li>
+        </li>}
       </ul>
 
       <div ref={frameRef} className="ui-gallery__frame" data-mode={mode}>
@@ -252,7 +253,7 @@ export default forwardRef<ProductGalleryHandle, Props>(function ProductGallery(
           </>
         )}
         <div className="ui-gallery__pills">
-          {!available ? (
+          {!model ? null : !available ? (
             <button ref={pillRef} type="button" className="ui-gallery__3d ui-soon" aria-disabled="true" aria-label={offLabel} title={offLabel}>
               <Rotate3d aria-hidden="true" />3D
             </button>

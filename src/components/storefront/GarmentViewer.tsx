@@ -22,8 +22,9 @@ interface Props {
   onContextLost: () => void;
 }
 
-// The side view the dev viewer uses, relative to the shoe's center (plan 10 turned every model toe-left).
-const SIDE = new Vector3(0, 0.15, 1).normalize();
+// Front-on, a little from above, relative to the garment's center (plan 17: each spec's rotateY turns
+// the model's front to +Z).
+const FRONT = new Vector3(0, 0.15, 1).normalize();
 const KEY_STEP = Math.PI / 12;
 
 type OrbitControlsImpl = ElementRef<typeof OrbitControls>;
@@ -63,7 +64,7 @@ function Lighting() {
   return null;
 }
 
-/** Frames the whole shoe side-on, then reports ready; refits when the canvas resizes. */
+/** Frames the whole garment front-on, then reports ready; refits when the canvas resizes. */
 function Fit({ object, onFit }: { object: Object3D; onFit: () => void }) {
   const camera = useThree((s) => s.camera) as PerspectiveCamera;
   const controls = useThree((s) => s.controls) as OrbitControlsImpl | null;
@@ -77,15 +78,15 @@ function Fit({ object, onFit }: { object: Object3D; onFit: () => void }) {
     const vfov = MathUtils.degToRad(camera.fov);
     const hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
     // The box fills a square frame edge to edge (the depth term leaves room to spin). A short, wide
-    // frame (phones) gives the shoe more room and lifts the image (not the orbit pivot), so the pill
-    // doesn't cover the sole.
+    // frame (phones) gives the garment more room and lifts the image (not the orbit pivot), so the pill
+    // doesn't cover the hem.
     const wide = camera.aspect > 1;
     const margin = Math.max(1, Math.sqrt(camera.aspect));
     if (wide) camera.setViewOffset(size.width, size.height, 0, size.height * 0.08, size.width, size.height);
     else camera.clearViewOffset();
     const dist = margin * Math.max(dims.y / 2 / Math.tan(vfov / 2), dims.x / 2 / Math.tan(hfov / 2)) + dims.z / 2;
     controls.target.copy(center);
-    camera.position.copy(center).addScaledVector(SIDE, dist);
+    camera.position.copy(center).addScaledVector(FRONT, dist);
     controls.update();
     invalidate();
     onFit();
@@ -93,7 +94,7 @@ function Fit({ object, onFit }: { object: Object3D; onFit: () => void }) {
   return null;
 }
 
-function Shoe({ url, parts, zones, onReady }: Pick<Props, 'url' | 'parts' | 'zones' | 'onReady'>) {
+function Garment({ url, parts, zones, onReady }: Pick<Props, 'url' | 'parts' | 'zones' | 'onReady'>) {
   const { scene } = useGLTF(url, false);
   const invalidate = useThree((s) => s.invalidate);
 
@@ -127,7 +128,7 @@ function ContextLoss({ onLost }: { onLost: () => void }) {
   return null;
 }
 
-export default function ShoeViewer({ url, parts, zones, label, onReady, onSpin, onContextLost }: Props) {
+export default function GarmentViewer({ url, parts, zones, label, onReady, onSpin, onContextLost }: Props) {
   const controlsRef = useRef<OrbitControlsImpl>(null);
   const [ready, setReady] = useState(false);
   const [reducedMotion] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -150,7 +151,7 @@ export default function ShoeViewer({ url, parts, zones, label, onReady, onSpin, 
       <Canvas frameloop="demand" dpr={[1, 2]} camera={{ fov: 30, near: 0.01, far: 100 }} gl={{ alpha: true, toneMapping: NeutralToneMapping }}>
         <Lighting />
         <ContextLoss onLost={onContextLost} />
-        <Shoe url={url} parts={parts} zones={zones} onReady={handleReady} />
+        <Garment url={url} parts={parts} zones={zones} onReady={handleReady} />
         <OrbitControls ref={controlsRef} makeDefault enableZoom={false} enablePan={false} enableDamping={!reducedMotion} onStart={onSpin} />
       </Canvas>
     </div>

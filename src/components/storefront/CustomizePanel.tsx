@@ -1,6 +1,6 @@
 // The Customize panel (plan 12): opened from the 3D view's Customize pill, it sits in the buy column
 // under the Color picker. One chip per zone the model has, that zone's Original color plus the Kix
-// palette, Reset, Save Design (or Sign In to Save) and this shoe's saved designs. Built from the
+// palette, Reset, Save Design (or Sign In to Save) and this garment's saved designs. Built from the
 // design system's primitives, since there is no design for it. State lives in ProductView.
 import { Bookmark, ChevronRight, LoaderCircle, RotateCcw, X } from 'lucide-react';
 import type { CSSProperties, Ref } from 'react';
@@ -8,7 +8,7 @@ import type { SavedDesign } from '../../wix/models/designs';
 import { PALETTE, paletteName } from '../../wix/models/palette';
 import type { Zone, ZoneColors } from '../../wix/models/presets';
 
-export const ZONE_LABELS: Record<Zone, string> = { upper: 'Upper', sole: 'Sole', laces: 'Laces', accent: 'Accent' };
+export const ZONE_LABELS: Record<Zone, string> = { main: 'Main', trim: 'Trim', detail: 'Details' };
 
 export type SaveState =
   | { kind: 'checking' }
@@ -28,7 +28,7 @@ interface Props {
   headingRef: Ref<HTMLHeadingElement>;
   zones: Zone[];
   zone: Zone;
-  /** The colors the shoe shows now. */
+  /** The colors the garment shows now. */
   shown: ZoneColors;
   /** The base colors (each zone's Original swatch). */
   original: ZoneColors;
@@ -51,7 +51,7 @@ interface Props {
   onRetryList: () => void;
 }
 
-/** What Add to Cart sends (plan 13): the stock pair, this design with its code, or nothing (blocked). */
+/** What Add to Cart sends (plan 13): the stock piece, this design with its code, or nothing (blocked). */
 export type CartNote = { kind: 'stock' } | { kind: 'code'; code: string } | { kind: 'unencodable' } | { kind: 'no_field' };
 
 /** The buy column's status text when a customized add is blocked. */

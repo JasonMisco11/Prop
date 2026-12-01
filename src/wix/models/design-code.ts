@@ -1,5 +1,5 @@
-// Design codes (plan 13): a customized pair's colors as a short code on its cart line and order,
-// e.g. KIX-D6S0. One character per zone in ZONES order (upper, sole, laces, accent):
+// Design codes (plans 13, 17): a customized piece's colors as a short code on its cart line and
+// order, e.g. NT-5S-. One character per zone in ZONES order (main, trim, detail):
 //   0-9, A-F  the PALETTE color at that index (so PALETTE is append-only, 16 at most)
 //   S         the stock color: that zone's color in the preset of the line's Color
 //   -         the model has no such part
@@ -11,11 +11,11 @@ import { ZONES, type Zone, type ZoneColors } from './presets';
 /** The products' free-text modifier the code is sent in (added by .seed/design-code.mjs). */
 export const DESIGN_CODE_FIELD = 'Design code';
 
-const PREFIX = 'KIX-';
+const PREFIX = 'NT-';
 const DIGITS = '0123456789ABCDEF';
-const CODE = /^KIX-[0-9A-FS-]{4}$/;
+const CODE = /^NT-[0-9A-FS-]{3}$/;
 // No trailing \b: a code can end in "-", which isn't a word character.
-const IN_TEXT = /(?:^|[\s:])(KIX-[0-9A-FS-]{4})(?=\s|$)/;
+const IN_TEXT = /(?:^|[\s:])(NT-[0-9A-FS-]{3})(?=\s|$)/;
 
 const same = (a: string | undefined, b: string | undefined) => Boolean(a && b && a.toUpperCase() === b.toUpperCase());
 
@@ -59,10 +59,10 @@ export function decodeDesignCode(code: string, stock: ZoneColors | null, zonesOn
   return zones;
 }
 
-/** A code with at least one palette color; all stock (KIX-SSSS, KIX-SS--) adds as the stock pair. */
+/** A code with at least one palette color; all stock (NT-SSS, NT-S--) adds as the stock piece. */
 export const isCustomCode = (code: string) => /[0-9A-F]/.test(code.slice(PREFIX.length));
 
-/** The design code in a line's description ("Design code: KIX-D6S0"), or null. */
+/** The design code in a line's description ("Design code: NT-5S-"), or null. */
 export function findDesignCode(lines: readonly string[]): string | null {
   for (const line of lines) {
     const match = line.match(IN_TEXT);

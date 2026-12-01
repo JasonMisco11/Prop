@@ -46,7 +46,7 @@ else {
 const orderDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 // UTC here; saved-designs.ts rewrites each <time> in the shopper's time zone, as the product page shows it.
 const savedDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
-const zoneLabel = { upper: 'upper', sole: 'sole', laces: 'laces', accent: 'accent' } as const;
+const zoneLabel = { main: 'main', trim: 'trim', detail: 'details' } as const;
 const colorsOf = (design: SavedDesign) => ZONES.filter((z) => design.zones[z]).map((z) => ({ zone: z, hex: design.zones[z]! }));
 const describe = (design: SavedDesign) => colorsOf(design).map(({ zone, hex }) => `${zoneLabel[zone]} ${paletteName(hex)?.toLowerCase() ?? 'original'}`).join(', ');
 
@@ -163,7 +163,7 @@ const memberSince = member.memberSince
               <ul class="ui-design-list">
                 {designs.map((design) => {
                   const href = `/products/${encodeURIComponent(design.productSlug)}?design=${encodeURIComponent(design.id)}`;
-                  // Several designs of one shoe: the base color and date tell their buttons apart.
+                  // Several designs of one garment: the base color and date tell their buttons apart.
                   const name = `${design.title || 'design'}${design.baseColor ? `, ${design.baseColor}` : ''}, saved ${savedDate.format(new Date(design.savedAt))}`;
                   return (
                     <li class="ui-design-row" data-design-row data-design-id={design.id} data-product-id={design.productId}>

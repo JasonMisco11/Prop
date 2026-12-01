@@ -26,7 +26,7 @@ export interface OrderLine {
   color: string | null;
   /** Other description lines as "Label: value" (Size). */
   details: string[];
-  /** A custom design code (KIX-…), else null. */
+  /** A custom design code (NT-…), else null. */
   designCode: string | null;
 }
 

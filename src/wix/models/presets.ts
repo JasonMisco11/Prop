@@ -4,7 +4,8 @@
 import { mediaKey } from '../media';
 import type { OptionChoice } from '../storefront/types';
 
-export const ZONES = ['upper', 'sole', 'laces', 'accent'] as const;
+// Garment zones (plan 17): main = body fabric, trim = collar/cuffs/straps/hems/lapels, detail = buttons/belt/sash/bow.
+export const ZONES = ['main', 'trim', 'detail'] as const;
 export type Zone = (typeof ZONES)[number];
 export type ZoneColors = Partial<Record<Zone, string>>;
 

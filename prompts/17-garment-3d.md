@@ -86,10 +86,10 @@ Every Nastel Trends garment can be spun in 3D on its product page in the color t
   - **`publish` saves `parts: spec.parts.filter((p) => p.zone !== 'remove')`** (`models.mjs:488` saves them unfiltered today). Otherwise `product-models.ts:12,22` rejects the whole row and the product shows no 3D.
   - The starter spec uses `main`; viewer labels; delete the 12 sneaker specs.
   - (check: `node --check`; forced failures on a hand-made spec: zone `upper` rejected, a `remove` part present in the web file rejected, missing preset rejected; a dry-run row's `parts` holds no `remove` entries; the output is shown.)
-- [x] 2. **`photo <slug> [color]` command** (check: `3d/nastel-atelier-slip-dress/champagne.jpg` and `3d/nastel-oxford-shirt/white.jpg` exist and match the Wix photos).
-- [ ] 3. **App zones:** `presets.ts`, `product-models.ts`, `designs.ts`, `design-code.ts` (`NT-`, 3 characters), `CustomizePanel` labels, `account.astro` labels, `useDesign` (if it names zones) (check: `npm run check` 0 errors; a throwaway round trip of `encodeDesignCode`/`decodeDesignCode` for `NT-5S-`, `NT-SSS` and a bad code, run with `npx jiti <script>`, because plain `node` can't load the extensionless TS imports in `design-code.ts`; output shown).
-- [ ] 4. **Clothing palette** in `palette.ts` (16 named colors, starting hexes) (check: `npm run check`).
-- [ ] 5. **Rename `ShoeViewer` → `GarmentViewer`**, update imports, comments and copy (check: `npm run check`; `npm run build` Complete; `rg -i "shoe" src` returns only plan-history comments, or none).
+- [x] 2. **`photo <slug> [color]` command** (check: `3d/nastel-atelier-slip-dress/champagne.png` and `3d/nastel-oxford-shirt/white.png` exist (the Wix originals are PNG) and match the Wix photos).
+- [x] 3. **App zones:** `presets.ts`, `product-models.ts`, `designs.ts`, `design-code.ts` (`NT-`, 3 characters), `CustomizePanel` labels, `account.astro` labels, `useDesign` (if it names zones) (check: `npm run check` 0 errors; a throwaway round trip of `encodeDesignCode`/`decodeDesignCode` for `NT-5S-`, `NT-SSS` and a bad code, run with `npx jiti <script>`, because plain `node` can't load the extensionless TS imports in `design-code.ts`; output shown).
+- [x] 4. **Clothing palette** in `palette.ts` (16 named colors, starting hexes) (check: `npm run check`).
+- [x] 5. **Rename `ShoeViewer` → `GarmentViewer`**, update imports, comments and copy (check: `npm run check`; `npm run build` Complete; `rg -i "shoe" src` returns only plan-history comments, or none).
 - [ ] 6. **Pilot. You:** make the two models in Tripo Studio and save them as `models/raw/nastel-atelier-slip-dress/champagne.glb` and `models/raw/nastel-oxford-shirt/white.glb`. **Me:**
   - `optimize`, map parts (including `remove` for the mannequin), set `rotateY` and re-optimize.
   - Write presets for both colors of each product and tune palette hexes by eye.

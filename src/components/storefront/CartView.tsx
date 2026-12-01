@@ -2,7 +2,7 @@
 // useCart (Cart V2, totals from Wix's estimate). Rendered client-only: the cart lives in the
 // visitor's Wix session. Checkout goes to Wix's hosted checkout through checkoutUrlWithReturn(), so
 // a finished order lands on /thank-you and an abandoned one comes back here. Lines link to their
-// product through line-links.ts (Wix's cart lines carry no URL); a customized pair shows its design
+// product through line-links.ts (Wix's cart lines carry no URL); a customized piece shows its design
 // code with a link that reopens it in 3D. Shipping and tax are "calculated at checkout" (kit rule).
 import { ArrowRight, CircleHelp, LoaderCircle, Minus, Package, Plus, ShieldCheck, Tag, Trash2, Truck, X } from 'lucide-react';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';

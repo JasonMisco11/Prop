@@ -2,7 +2,7 @@
 // the main frame with prev/next arrows, an expand lightbox and the 3D pill. One activeIndex into the
 // gallery; a color pick (the kit's imageUrl) moves it to the photo with the same media key, so
 // thumbnails and arrows keep working after a pick. The 3D tile and pill swap the frame for the lazy
-// ShoeViewer, colored by resolvePreset; no WebGL, a load error, a 20 s timeout or a lost context
+// GarmentViewer, colored by resolvePreset; no WebGL, a load error, a 20 s timeout or a lost context
 // fall back to photos and turn 3D off for the visit. In 3D, a Customize pill opens the buy column's
 // panel (plan 12): the parent passes the custom colors back as customZones and drives the deep link
 // through the handle. With startIn3d (the 3D-first experiment, plan 14) the server renders the
@@ -15,10 +15,10 @@ import { captureError, track } from '../../scripts/analytics';
 import { imgAttrs, mediaKey } from '../../wix/media';
 import { resolvePreset, type ColorGroup, type Preset, type ProductModel, type ZoneColors } from '../../wix/models/presets';
 
-type ShoeViewerType = typeof import('../storefront/ShoeViewer').default;
+type GarmentViewerType = typeof import('../storefront/GarmentViewer').default;
 // Client only: the server build never bundles three.
-const ShoeViewer = lazy<ShoeViewerType>(() =>
-  import.meta.env.SSR ? Promise.resolve({ default: (() => null) as unknown as ShoeViewerType }) : import('../storefront/ShoeViewer'),
+const GarmentViewer = lazy<GarmentViewerType>(() =>
+  import.meta.env.SSR ? Promise.resolve({ default: (() => null) as unknown as GarmentViewerType }) : import('../storefront/GarmentViewer'),
 );
 
 interface Props {
@@ -226,7 +226,7 @@ export default forwardRef<ProductGalleryHandle, Props>(function ProductGallery(
         {viewing3d && model && mounted && (
           <ViewerBoundary onError={onViewerError}>
             <Suspense fallback={null}>
-              <ShoeViewer url={model.modelUrl} parts={model.parts} zones={customZones ?? preset?.zones ?? null} label={viewerLabel} onReady={onReady} onSpin={onSpin} onContextLost={onContextLost} />
+              <GarmentViewer url={model.modelUrl} parts={model.parts} zones={customZones ?? preset?.zones ?? null} label={viewerLabel} onReady={onReady} onSpin={onSpin} onContextLost={onContextLost} />
             </Suspense>
           </ViewerBoundary>
         )}

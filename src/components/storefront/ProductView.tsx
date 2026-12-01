@@ -5,7 +5,7 @@
 // first option with no pick. The add confirms inline; the header bag shows the new count. In 3D, the
 // Customize panel (plan 12) sits under the Color picker; this island owns the design, its saves and
 // the ?design= / ?resume=design links, since the gallery and the buy column are siblings. A
-// customized pair goes into the cart with its design code in the products' "Design code" field, and
+// customized piece goes into the cart with its design code in the products' "Design code" field, and
 // ?code= opens a code in 3D (plan 13). In the 3D-first experiment (plan 14) the server passes the
 // visitor's version: `test` opens the gallery in 3D, and either version records the exposure.
 import { Heart, LoaderCircle, ShoppingBag } from 'lucide-react';
@@ -108,7 +108,7 @@ export default function ProductView({ initial, eyebrow, summaryHtml, model, expe
   const latest = useRef({ rev: design.rev, custom: design.custom, open: design.open, applyDesign });
   latest.current = { rev: design.rev, custom: design.custom, open: design.open, applyDesign };
 
-  /** Only the model's zones, so a design never stores a part the shoe doesn't have. */
+  /** Only the model's zones, so a design never stores a part the garment doesn't have. */
   const savedZones = (colors: ZoneColors): ZoneColors => Object.fromEntries(zonesOnModel.filter((z) => colors[z]).map((z) => [z, colors[z]]));
 
   // Only the newest list read lands (a slow first read mustn't hide a design saved since).
@@ -141,7 +141,7 @@ export default function ProductView({ initial, eyebrow, summaryHtml, model, expe
         kind === 'update' ? design.savedId! : undefined,
       );
       track('design_saved', { product_id: product.id, kind });
-      // Reset, a stock color pick or another design while saving: the shoe isn't this design any more.
+      // Reset, a stock color pick or another design while saving: the garment isn't this design any more.
       if (latest.current.rev === rev) {
         design.saved(saved.id);
         setDesignStatus({ tone: 'done', text: 'Saved to your account.', link: { href: '/account#saved-designs-title', label: 'See all' } });
@@ -248,7 +248,7 @@ export default function ProductView({ initial, eyebrow, summaryHtml, model, expe
     })();
   }, [member.loading]); // runs once, when the session settles
 
-  // What Add to Cart sends (plan 13): the stock pair, or the pair with its design code in the
+  // What Add to Cart sends (plan 13): the stock piece, or the piece with its design code in the
   // products' "Design code" field. The code is read against the picked Color's preset; before a
   // pick, against the colors the design starts from (a pick of that color keeps the design).
   const designField = product.modifiers.find((m) => m.type === 'text' && (m.title === DESIGN_CODE_FIELD || m.name === DESIGN_CODE_FIELD)) ?? null;

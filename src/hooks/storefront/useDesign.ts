@@ -1,5 +1,5 @@
 // The product page's design state (plan 12): which zone the Customize panel edits, the custom zone
-// colors and the saved design they came from. `zones` null means the shoe shows its base: the preset
+// colors and the saved design they came from. `zones` null means the garment shows its base: the preset
 // the 3D view resolved (plan 11's rule), or a loaded design's own colors when its stock color can't
 // be picked. "Customized" means custom colors exist, whether or not the panel is open.
 import { useCallback, useMemo, useState } from 'react';
@@ -55,9 +55,9 @@ export function useDesign(preset: Preset | null, zonesOnModel: Zone[]) {
       open: state.open,
       zone,
       base,
-      /** Custom colors, or null when the shoe shows its base. */
+      /** Custom colors, or null when the garment shows its base. */
       custom: state.zones,
-      /** What the shoe shows now. */
+      /** What the garment shows now. */
       shown: state.zones ?? base?.zones ?? null,
       /** Colors the gallery shows instead of its own preset; null lets the preset show. */
       override: state.zones ?? state.baseOverride?.zones ?? null,

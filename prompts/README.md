@@ -15,3 +15,4 @@
 - [13 · Cart page, checkout, design codes on orders, order history and paid-order revenue](13-cart-checkout-and-orders.md) — approved
 - [14 · Experiment: product page opens in 3D first vs photos first](14-product-3d-first-experiment.md) — approved
 - [15 · Nastel Trends on Wix: new site, apps, clothing catalog and CMS collections](15-nastel-trends-wix-setup.md) — done
+- [17 · Garment 3D: spin and recolor Nastel Trends clothing (Main, Trim, Details)](17-garment-3d.md) — approved

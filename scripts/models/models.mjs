@@ -1,9 +1,10 @@
-// Product 3D models (plan 10): shrink a Tripo export, upload it to Wix Media, save it in the
+// Product 3D models (plans 10, 17): shrink a Tripo export, upload it to Wix Media, save it in the
 // ProductModels CMS collection with its parts map and one color preset per Wix color choice.
 //
 //   npm run models -- setup                  create the ProductModels collection (idempotent)
 //   npm run models -- setup-designs          create the SavedDesigns collection (plan 12; idempotent, checks permissions)
-//   npm run models -- optimize <slug>        models/raw/<color>.glb → models/web/<slug>.glb (< 5 MB, parts kept)
+//   npm run models -- photo <slug> [color]   the color's Wix photo → 3d/<slug>/<color>.<ext>, to make the model from in Tripo (plan 17)
+//   npm run models -- optimize <slug>        models/raw/<slug>/<color>.glb → models/web/<slug>.glb (< 5 MB, parts kept, `remove` parts dropped)
 //   npm run models -- publish <slug> [--dry-run]   validate models/specs/<slug>.json, upload, save the row
 //   npm run models -- view                   viewer on http://localhost:4400/scripts/models/viewer.html?slug=<slug>
 //
@@ -20,7 +21,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { NodeIO } from "@gltf-transform/core";
 import { ALL_EXTENSIONS } from "@gltf-transform/extensions";
-import { center, cloneDocument, meshopt, simplifyPrimitive, textureCompress, weld } from "@gltf-transform/functions";
+import { center, cloneDocument, meshopt, prune, simplifyPrimitive, textureCompress, weld } from "@gltf-transform/functions";
 import { MeshoptDecoder, MeshoptEncoder, MeshoptSimplifier } from "meshoptimizer";
 import sharp from "sharp";
 
@@ -28,8 +29,11 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const RAW_DIR = join(ROOT, "models/raw");
 const WEB_DIR = join(ROOT, "models/web");
 const SPEC_DIR = join(ROOT, "models/specs");
+const PHOTO_DIR = join(ROOT, "3d");
 const COLLECTION = "ProductModels";
-const ZONES = ["upper", "sole", "laces", "accent"];
+// Garment zones (plan 17). A spec may also map a part to REMOVE (mannequin, stand): optimize drops it.
+const ZONES = ["main", "trim", "detail"];
+const REMOVE = "remove";
 const MAX_BYTES = 5_000_000;
 const MIN_PART_TRIS = 3000;
 // Each attempt rebuilds from the raw file. simplify() stops at its error limit before reaching the
@@ -128,10 +132,11 @@ async function readProduct(slug) {
   return { id: product.id, name: product.name, slug: product.slug, choices };
 }
 
-/** The one raw GLB named after one of the product's colors. */
+/** The one raw GLB in models/raw/<slug>/ named after one of the product's colors (plan 17: per product, since garments share color names). */
+const rawPath = (product, raw) => join(RAW_DIR, product.slug, raw);
 function findRaw(product) {
-  const hits = product.choices.map((c) => `${kebab(c.name)}.glb`).filter((f) => existsSync(join(RAW_DIR, f)));
-  if (hits.length !== 1) fail(`${product.slug}: expected one raw model named after a color (${product.choices.map((c) => kebab(c.name) + ".glb").join(", ")}) in models/raw, found ${hits.length}`);
+  const hits = product.choices.map((c) => `${kebab(c.name)}.glb`).filter((f) => existsSync(rawPath(product, f)));
+  if (hits.length !== 1) fail(`${product.slug}: expected one raw model named after a color (${product.choices.map((c) => kebab(c.name) + ".glb").join(", ")}) in models/raw/${product.slug}, found ${hits.length}`);
   const raw = hits[0];
   return { raw, madeFrom: product.choices.find((c) => `${kebab(c.name)}.glb` === raw).name };
 }
@@ -203,7 +208,7 @@ async function neutralShading(doc) {
   }
 }
 
-/** Turn the shoe around Y (spec.rotateY, degrees) at the scene's top node, then stand it centered on y = 0. */
+/** Turn the model around Y (spec.rotateY, degrees) at the scene's top node, then stand it centered on y = 0. */
 async function orient(doc, rotateY) {
   const half = (rotateY * Math.PI) / 360;
   const q = [0, Math.sin(half), 0, Math.cos(half)];
@@ -261,11 +266,15 @@ function specProblems(spec, product, nodes) {
   const named = (spec.parts ?? []).map((p) => p.node);
   for (const node of nodes) if (!named.includes(node)) problems.push(`part ${node} has no zone`);
   for (const part of spec.parts ?? []) {
+    if (part.zone === REMOVE) {
+      if (nodes.includes(part.node)) problems.push(`part ${part.node} is marked "${REMOVE}" but is still in the model: run optimize again`);
+      continue;
+    }
     if (!nodes.includes(part.node)) problems.push(`part ${part.node} isn't in the model (it has ${nodes.join(", ")})`);
-    if (!ZONES.includes(part.zone)) problems.push(`part ${part.node} has zone "${part.zone}"; zones are ${ZONES.join(", ")}`);
+    if (!ZONES.includes(part.zone)) problems.push(`part ${part.node} has zone "${part.zone}"; zones are ${ZONES.join(", ")} (or "${REMOVE}")`);
   }
   if (new Set(named).size !== named.length) problems.push("a part is listed twice");
-  const zones = [...new Set((spec.parts ?? []).map((p) => p.zone))].sort();
+  const zones = [...new Set((spec.parts ?? []).filter((p) => p.zone !== REMOVE).map((p) => p.zone))].sort();
   for (const choice of product.choices) {
     const preset = (spec.presets ?? []).find((p) => p.choiceId === choice.choiceId);
     if (!preset) {
@@ -283,7 +292,7 @@ function specProblems(spec, product, nodes) {
   return problems;
 }
 
-/** A first spec to edit: every part on the upper, the made color from texture averages. */
+/** A first spec to edit: every part on main, the made color from texture averages. */
 function starterSpec(product, raw, madeFrom, colors) {
   const average = hexOf(
     [0, 1, 2].map((i) => {
@@ -296,8 +305,8 @@ function starterSpec(product, raw, madeFrom, colors) {
     raw,
     madeFrom,
     rotateY: 0,
-    parts: Object.keys(colors).map((node) => ({ node, zone: "upper", label: "" })),
-    presets: product.choices.map((c) => ({ choiceId: c.choiceId, color: c.name, zones: { upper: c.name === madeFrom ? average : c.colorCode.toUpperCase() } })),
+    parts: Object.keys(colors).map((node) => ({ node, zone: "main", label: "" })),
+    presets: product.choices.map((c) => ({ choiceId: c.choiceId, color: c.name, zones: { main: c.name === madeFrom ? average : c.colorCode.toUpperCase() } })),
   };
 }
 
@@ -309,8 +318,25 @@ async function optimize(slug) {
   const spec = existsSync(specPath(slug)) ? readJson(specPath(slug)) : null;
   const rotateY = spec?.rotateY ?? 0;
   const io = await makeIO();
-  console.log(`${product.name} (${product.slug}) ← models/raw/${raw}, made in ${madeFrom}, rotateY ${rotateY}°`);
-  const source = await io.read(join(RAW_DIR, raw));
+  console.log(`${product.name} (${product.slug}) ← models/raw/${product.slug}/${raw}, made in ${madeFrom}, rotateY ${rotateY}°`);
+  const source = await io.read(rawPath(product, raw));
+  // Plan 17: drop the spec's `remove` parts (mannequin, stand) and everything only they used, before
+  // the part signature is taken, so the checks and per-part tables below see the kept parts only.
+  const removed = (spec?.parts ?? []).filter((p) => p.zone === REMOVE).map((p) => p.node);
+  const rawNodes = partNodes(source).map((n) => n.getName());
+  const strays = removed.filter((name) => !rawNodes.includes(name));
+  if (strays.length) fail(`${slug}: the spec removes ${strays.join(", ")}, which the raw model doesn't have (it has ${rawNodes.join(", ")})`);
+  for (const node of partNodes(source)) {
+    if (!removed.includes(node.getName())) continue;
+    const mesh = node.getMesh();
+    node.dispose();
+    mesh?.dispose();
+  }
+  if (removed.length) {
+    await source.transform(prune());
+    console.log(`  removed ${removed.join(", ")}`);
+  }
+  if (partNodes(source).length === 0) fail(`${slug}: the spec removes every part`);
   const expected = partSignature(source);
   const colors = await partColors(source);
 
@@ -325,6 +351,9 @@ async function optimize(slug) {
   const emptied = expected.nodes.filter((_, i) => result.after[i] === 0);
   if (emptied.length) fail(`${slug}: simplifying left no triangles in ${emptied.join(", ")}; nothing written`);
   const got = partSignature(result.doc);
+  const leftover = got.nodes.filter((name) => removed.includes(name));
+  if (leftover.length) fail(`${slug}: ${leftover.join(", ")} should have been removed; nothing written`);
+  if (got.meshes !== got.nodes.length) fail(`${slug}: ${got.meshes} meshes for ${got.nodes.length} parts (a removed part's mesh stayed); nothing written`);
   for (const key of ["nodes", "meshes", "materials"]) {
     if (JSON.stringify(got[key]) !== JSON.stringify(expected[key])) fail(`${slug}: parts changed while optimizing (${key}: ${JSON.stringify(expected[key])} → ${JSON.stringify(got[key])}); nothing written`);
   }
@@ -435,6 +464,9 @@ async function publish(slug, dryRun) {
   if (bytes.byteLength >= MAX_BYTES) fail(`${slug}: ${mb(bytes.byteLength)} MB, over 5 MB`);
   const sha = createHash("sha256").update(bytes).digest("hex");
   console.log(`${product.name}: spec valid, ${nodes.length} parts, ${spec.presets.length} presets, ${mb(bytes.byteLength)} MB`);
+  // `remove` parts aren't in the file; the storefront rejects a row with a zone it doesn't know.
+  const rowParts = spec.parts.filter((p) => p.zone !== REMOVE);
+  console.log(`  row parts: ${rowParts.map((p) => `${p.node}=${p.zone}`).join(", ")}`);
   if (dryRun) return console.log("  --dry-run: nothing uploaded, nothing written");
   writeFileSync(file, bytes);
 
@@ -485,7 +517,7 @@ async function publish(slug, dryRun) {
     modelFileId: fileId,
     modelBytes: bytes.byteLength,
     madeFrom: spec.madeFrom,
-    parts: spec.parts,
+    parts: rowParts,
     presets: spec.presets,
   };
   const saved = await call("POST", "/wix-data/v2/bulk/items/save", { dataCollectionId: COLLECTION, dataItems: [{ id: product.id, data }] });
@@ -493,6 +525,27 @@ async function publish(slug, dryRun) {
   if (!meta?.success) fail(`Bulk Save failed: ${JSON.stringify(saved).slice(0, 400)}`);
   console.log(`  saved ${COLLECTION}/${meta.id} (${before ? "replaced" : "inserted"})`);
   if (before?.modelFileId && before.modelFileId !== fileId) console.log(`  the previous model file ${before.modelFileId} is still in Wix Media (not deleted)`);
+}
+
+/** The color's main Wix photo (default: the first color) → 3d/<slug>/<color>.<ext>, to upload to Tripo Studio. */
+async function photo(slug, colorName) {
+  const { products } = await call("POST", "/stores/v3/products/query", {
+    query: { filter: { slug: { $eq: slug } }, paging: { limit: 1 } },
+    fields: ["MEDIA_ITEMS_INFO", "PRODUCT_CHOICES_MEDIA_REFERENCES"],
+  });
+  const product = products?.[0] ?? fail(`No product with slug "${slug}"`);
+  const option = (product.options ?? []).find((o) => o.optionRenderType === "SWATCH_CHOICES" || o.optionRenderType === "COLOR_CHOICES") ?? fail(`${slug} has no color option`);
+  const choices = option.choicesSettings?.choices ?? [];
+  const choice = (colorName ? choices.find((c) => c.name.toLowerCase() === colorName.toLowerCase()) : choices[0]) ?? fail(`${slug} has no color "${colorName}" (it has ${choices.map((c) => c.name).join(", ")})`);
+  const mediaId = choice.media?.items?.[0]?.mediaId ?? fail(`${slug}: color "${choice.name}" has no linked photo`);
+  const url = product.media?.itemsInfo?.items?.find((i) => i.id === mediaId)?.image?.url ?? fail(`${slug}: photo ${mediaId} isn't in the gallery`);
+  const res = await fetchRetry(url, {});
+  if (!res.ok) fail(`${url} → ${res.status}`);
+  const ext = (url.split("?")[0].match(/\.(jpe?g|png|webp)$/i)?.[1] ?? "jpg").toLowerCase();
+  const out = join(PHOTO_DIR, slug, `${kebab(choice.name)}.${ext}`);
+  mkdirSync(dirname(out), { recursive: true });
+  writeFileSync(out, Buffer.from(await res.arrayBuffer()));
+  console.log(`${product.name}, ${choice.name}: wrote ${out.slice(ROOT.length + 1)}. Make the model from it in Tripo Studio, then save it as models/raw/${slug}/${kebab(choice.name)}.glb`);
 }
 
 async function view() {
@@ -509,10 +562,11 @@ try {
   if (major < 24 || (major === 24 && minor < 18)) fail(`Node ${process.versions.node}: the Wix CLI needs 24.18+. Prefix PATH="$HOME/.nvm/versions/node/v24.18.0/bin:$PATH"`);
   if (command === "setup") await setup();
   else if (command === "setup-designs") await setupDesigns();
+  else if (command === "photo") await photo(needSlug(), flags.join(" ") || undefined);
   else if (command === "optimize") await optimize(needSlug());
   else if (command === "publish") await publish(needSlug(), flags.includes("--dry-run"));
   else if (command === "view") await view();
-  else fail("usage: npm run models -- setup | setup-designs | optimize <slug> | publish <slug> [--dry-run] | view");
+  else fail("usage: npm run models -- setup | setup-designs | photo <slug> [color] | optimize <slug> | publish <slug> [--dry-run] | view");
 } catch (error) {
   console.error(`✖ ${error.message}`);
   process.exitCode = 1;

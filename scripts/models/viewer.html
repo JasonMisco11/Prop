@@ -167,7 +167,7 @@
         controls.update();
         renderer.render(scene, camera);
       });
-      // A contact sheet: the whole shoe, then each part highlighted, one tile each.
+      // A contact sheet: the whole model, then each part highlighted, one tile each.
       function sheet(view = 'side', mode = 'parts') {
         setView(view);
         const tiles = mode === 'presets' ? [null, ...(state.spec?.presets ?? []).map((_, i) => i)] : [null, ...state.parts.map((p) => p.name)];
